@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Python Full Stack Roadmap — Resource Finder &amp; Progress Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Python Full Stack Roadmap</h1>
+    <p class="subtitle">Filter reviewed resources by topic, level, type, and cost, or track your 52-week checklist locally in your browser.</p>
+    <nav aria-label="Primary repository links" class="top-nav">
+      <a href="../README.md">README</a>
+      <a href="../START-HERE.md">Start Here</a>
+      <a href="../ROADMAP.md">52-Week Roadmap</a>
+      <a href="../examples/booking/COMPARISON.md">DRF vs FastAPI</a>
+      <a href="../resources/README.md">Markdown Indexes</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <noscript>
+      <section class="panel">
+        <h2>JavaScript Disabled — Direct Markdown Navigation</h2>
+        <p>All core content is available without JavaScript via the repository indexes:</p>
+        <ul>
+          <li><a href="../ROADMAP.md">52-Week Roadmap</a></li>
+          <li><a href="../skills/README.md">99 Skills Matrix</a></li>
+          <li><a href="../projects/README.md">30 Portfolio Projects</a></li>
+          <li><a href="../interviews/README.md">76 Interview Questions</a></li>
+          <li><a href="../resources/README.md">Curated Resource Indexes</a></li>
+        </ul>
+      </section>
+    </noscript>
+
+    <section class="panel" aria-labelledby="finder-heading">
+      <h2 id="finder-heading">Resource Finder</h2>
+      <form id="filter-form" class="filters" onsubmit="return false;">
+        <div class="field">
+          <label for="q">Search</label>
+          <input id="q" name="q" type="search" placeholder="e.g. FastAPI, SQL, pytest, Automate..." />
+        </div>
+        <div class="field">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option value="">All topics</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="kind">Type</label>
+          <select id="kind" name="kind">
+            <option value="">All types</option>
+            <option value="course">Course</option>
+            <option value="video">YouTube</option>
+            <option value="github">GitHub</option>
+            <option value="book_doc">Book / Doc</option>
+            <option value="tool">Tool / Library</option>
+            <option value="practice_lab">Practice / Lab</option>
+            <option value="community">Community</option>
+            <option value="lets_code_resource">Let's Code (Provider-Owned)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="level">Level</label>
+          <select id="level" name="level">
+            <option value="">All levels</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+            <option value="all">All levels (tag)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cost">Cost</label>
+          <select id="cost" name="cost">
+            <option value="">Any cost (includes unknown)</option>
+            <option value="free">Confirmed free only</option>
+            <option value="free_audit">Free audit</option>
+            <option value="free_tier">Free tier</option>
+          </select>
+        </div>
+        <div class="filter-actions">
+          <button type="button" id="reset-filters">Reset</button>
+          <button type="button" id="copy-link">Copy filtered link</button>
+        </div>
+      </form>
+
+      <p id="result-count" class="result-count" role="status" aria-live="polite">Loading catalog…</p>
+      <div id="empty-state" class="empty-state" hidden>
+        <p>No resources match those filters. Note that entries with <code>unknown</code> cost are excluded from the Confirmed free filter.</p>
+        <button type="button" id="empty-reset">Clear all filters</button>
+      </div>
+      <ul id="results-list" class="results-list"></ul>
+    </section>
+
+    <section class="panel" aria-labelledby="progress-heading">
+      <div class="panel-header">
+        <h2 id="progress-heading">52-Week Progress Tracker (Browser-Local)</h2>
+        <span id="progress-summary" aria-live="polite">0 / 52 completed</span>
+      </div>
+      <p id="storage-note" class="muted">Progress is saved only in this browser's <code>localStorage</code> by stable task ID and is never added to shareable URLs.</p>
+      <div class="progress-actions">
+        <button type="button" id="export-progress">Export JSON</button>
+        <label class="file-btn">
+          Import JSON
+          <input type="file" id="import-progress" accept="application/json" hidden />
+        </label>
+        <button type="button" id="clear-progress">Clear progress</button>
+      </div>
+      <p id="progress-status" role="status" aria-live="polite" class="muted"></p>
+      <ul id="task-list" class="task-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

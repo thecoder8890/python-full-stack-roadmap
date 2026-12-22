@@ -1,0 +1,761 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "project-personal-portfolio-with-a-django-blog",
+      "slug": "django-portfolio-blog",
+      "title": "Personal portfolio with a Django blog",
+      "level": "beginner",
+      "status": "brief",
+      "week_ref": "W15",
+      "milestones": [
+        "M05"
+      ],
+      "stack": "Django, Postgres, Railway or Render",
+      "core_skills": [
+        "Django models",
+        "templates",
+        "admin",
+        "deployment"
+      ],
+      "skills": [
+        "skill-django-project-structure-apps-settings",
+        "skill-django-models-and-the-orm",
+        "skill-django-migrations-and-schema-evolution",
+        "skill-django-querysets-select-related-and-prefetch-related"
+      ],
+      "acceptance_scenario": "Given a database with one published post and one draft post, When an anonymous visitor loads the list, searches for the draft title, or visits the draft URL directly, Then only the published post is visible, drafts return 404, and an empty blog renders an accessible empty state.",
+      "honest_portfolio_bullet": "Built Personal portfolio with a Django blog (Django, Postgres, Railway or Render) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-cli-tool-packaged-and-published",
+      "slug": "cli-booking-checker",
+      "title": "CLI tool packaged and published",
+      "level": "beginner",
+      "status": "tested-implementation",
+      "week_ref": "W07",
+      "milestones": [
+        "M03"
+      ],
+      "stack": "Python, pytest, PyPI",
+      "core_skills": [
+        "Python packaging",
+        "argparse or Typer",
+        "tests"
+      ],
+      "skills": [],
+      "acceptance_scenario": "Given a built wheel of the booking duplicate checker, When installed into a fresh virtual environment outside the source directory and executed against clean.csv and sample.csv, Then clean exits 0 and sample exits 1 with exact duplicate diagnostics.",
+      "honest_portfolio_bullet": "Built CLI tool packaged and published (Python, pytest, PyPI) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-to-do-app-with-user-accounts",
+      "slug": "multi-user-todo",
+      "title": "To-do app with user accounts",
+      "level": "beginner",
+      "status": "brief",
+      "week_ref": "W16",
+      "milestones": [
+        "M05"
+      ],
+      "stack": "Django, Postgres",
+      "core_skills": [
+        "Auth",
+        "CRUD",
+        "permissions",
+        "forms"
+      ],
+      "skills": [
+        "skill-django-project-structure-apps-settings",
+        "skill-django-models-and-the-orm",
+        "skill-django-migrations-and-schema-evolution",
+        "skill-django-querysets-select-related-and-prefetch-related"
+      ],
+      "acceptance_scenario": "Given two authenticated users who each create a task with the identical title 'Review slots', When user A completes their task and requests user B's task ID, Then user B's task remains incomplete and cross-user lookup returns 404 without leaking details.",
+      "honest_portfolio_bullet": "Built To-do app with user accounts (Django, Postgres) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-weather-or-news-dashboard-from-a-public-api",
+      "slug": "resilient-weather-dashboard",
+      "title": "Weather or news dashboard from a public API",
+      "level": "beginner",
+      "status": "brief",
+      "week_ref": "W03",
+      "milestones": [
+        "M01"
+      ],
+      "stack": "Django or Flask, requests, Redis",
+      "core_skills": [
+        "HTTP clients",
+        "caching",
+        "error handling",
+        "templates"
+      ],
+      "skills": [
+        "skill-python-core-syntax-data-types-control-flow",
+        "skill-python-core-functions-args-kwargs-scope",
+        "skill-python-core-comprehensions-and-generators",
+        "skill-python-core-oop-classes-inheritance-dunder-methods"
+      ],
+      "acceptance_scenario": "Given a local fake API provider that returns valid readings first and then times out, When the dashboard refreshes during the outage, Then it displays the last successful reading with its age and an accessible retry control.",
+      "honest_portfolio_bullet": "Built Weather or news dashboard from a public API (Django or Flask, requests, Redis) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-url-shortener-with-click-analytics",
+      "slug": "url-shortener-analytics",
+      "title": "URL shortener with click analytics",
+      "level": "beginner",
+      "status": "brief",
+      "week_ref": "W14",
+      "milestones": [
+        "M05"
+      ],
+      "stack": "FastAPI or Django, Postgres, Redis",
+      "core_skills": [
+        "Routing",
+        "hashing",
+        "models",
+        "aggregation"
+      ],
+      "skills": [
+        "skill-django-project-structure-apps-settings",
+        "skill-django-models-and-the-orm",
+        "skill-django-migrations-and-schema-evolution",
+        "skill-django-querysets-select-related-and-prefetch-related"
+      ],
+      "acceptance_scenario": "Given a deterministic fixture that forces a short-code collision, When a new URL is submitted, Then the existing destination remains intact and a distinct code is generated within bounded retries.",
+      "honest_portfolio_bullet": "Built URL shortener with click analytics (FastAPI or Django, Postgres, Redis) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-rest-api-with-drf-full-crud-and-relationships",
+      "slug": "drf-booking-api",
+      "title": "REST API with DRF: full CRUD and relationships",
+      "level": "intermediate",
+      "status": "tested-implementation",
+      "week_ref": "W19",
+      "milestones": [
+        "M06"
+      ],
+      "stack": "Django, DRF, Postgres",
+      "core_skills": [
+        "Serializers",
+        "viewsets",
+        "permissions",
+        "pagination"
+      ],
+      "skills": [
+        "skill-api-design-rest-design-resources-versioning-idempotency",
+        "skill-api-design-pagination-filtering-and-sorting",
+        "skill-api-design-error-contracts-and-status-semantics",
+        "skill-api-design-openapi-and-documentation"
+      ],
+      "acceptance_scenario": "Given the Django REST Framework booking API with room CRUD and reservation endpoints, When a client attempts to delete a room that has an active reservation, Then the API refuses deletion without breaking referential integrity and passes C01-C14.",
+      "honest_portfolio_bullet": "Built REST API with DRF: full CRUD and relationships (Django, DRF, Postgres) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-same-api-rebuilt-in-fastapi",
+      "slug": "fastapi-booking-api",
+      "title": "Same API rebuilt in FastAPI",
+      "level": "intermediate",
+      "status": "tested-implementation",
+      "week_ref": "W22",
+      "milestones": [
+        "M07"
+      ],
+      "stack": "FastAPI, SQLAlchemy, Postgres",
+      "core_skills": [
+        "Pydantic",
+        "Depends",
+        "async",
+        "SQLAlchemy",
+        "Alembic"
+      ],
+      "skills": [
+        "skill-fastapi-path-operations-parameters-and-routing",
+        "skill-fastapi-pydantic-models-and-validation",
+        "skill-fastapi-dependency-injection-depends",
+        "skill-fastapi-async-endpoints-and-concurrency"
+      ],
+      "acceptance_scenario": "Given the FastAPI booking API running against its own isolated database, When the exact DRF black-box contract suite C01-C14 runs unchanged against the FastAPI base URL, Then every assertion passes with matching status codes and error shapes.",
+      "honest_portfolio_bullet": "Built Same API rebuilt in FastAPI (FastAPI, SQLAlchemy, Postgres) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-jwt-authentication-with-refresh-rotation",
+      "slug": "jwt-auth-refresh-rotation",
+      "title": "JWT authentication with refresh rotation",
+      "level": "intermediate",
+      "status": "brief",
+      "week_ref": "W31",
+      "milestones": [
+        "M10"
+      ],
+      "stack": "DRF Simple JWT or FastAPI, Redis",
+      "core_skills": [
+        "Token auth",
+        "refresh",
+        "revocation",
+        "permissions"
+      ],
+      "skills": [
+        "skill-security-owasp-top-10",
+        "skill-security-sql-injection-and-parameterised-queries",
+        "skill-security-xss-csrf-and-django-s-protections",
+        "skill-security-password-hashing-and-auth-flows"
+      ],
+      "acceptance_scenario": "Given a maintained JWT library and a controlled clock, When a refresh token expires, is rotated, or is revoked on logout, Then old refresh tokens are rejected and synthetic accounts cannot reuse revoked tokens.",
+      "honest_portfolio_bullet": "Built JWT authentication with refresh rotation (DRF Simple JWT or FastAPI, Redis) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-blog-with-htmx-interactivity",
+      "slug": "htmx-interactive-blog",
+      "title": "Blog with HTMX interactivity",
+      "level": "intermediate",
+      "status": "brief",
+      "week_ref": "W26",
+      "milestones": [
+        "M08"
+      ],
+      "stack": "Django, HTMX, Tailwind",
+      "core_skills": [
+        "Server rendering",
+        "HTMX",
+        "partial updates"
+      ],
+      "skills": [
+        "skill-frontend-html-and-css-fundamentals",
+        "skill-frontend-javascript-essentials-dom-fetch-async",
+        "skill-frontend-htmx-or-alpine-js",
+        "skill-frontend-tailwind-or-bootstrap"
+      ],
+      "acceptance_scenario": "Given a server-rendered blog enhanced with HTMX filtering, When a user filters articles with JS enabled it swaps only the list fragment and updates history, and When JavaScript is disabled standard links still render the filtered page.",
+      "honest_portfolio_bullet": "Built Blog with HTMX interactivity (Django, HTMX, Tailwind) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-e-commerce-store-with-stripe",
+      "slug": "stripe-test-store",
+      "title": "E-commerce store with Stripe",
+      "level": "intermediate",
+      "status": "brief",
+      "week_ref": "W28",
+      "milestones": [
+        "M09"
+      ],
+      "stack": "Django, Stripe, Postgres, Celery",
+      "core_skills": [
+        "Cart",
+        "checkout",
+        "webhooks",
+        "inventory",
+        "orders"
+      ],
+      "skills": [
+        "skill-async-jobs-celery-workers-brokers-and-results",
+        "skill-async-jobs-task-retries-idempotency-and-dead-letters",
+        "skill-async-jobs-scheduled-tasks-celery-beat-cron",
+        "skill-async-jobs-websockets-and-real-time-channels-fastapi-ws"
+      ],
+      "acceptance_scenario": "Given a local fake payment webhook event delivered twice with the same event ID, When the handler processes both deliveries, Then exactly one fulfillment record is created and orders display a pending state until confirmation.",
+      "honest_portfolio_bullet": "Built E-commerce store with Stripe (Django, Stripe, Postgres, Celery) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-background-job-pipeline-with-celery",
+      "slug": "celery-report-pipeline",
+      "title": "Background job pipeline with Celery",
+      "level": "intermediate",
+      "status": "brief",
+      "week_ref": "W28",
+      "milestones": [
+        "M09"
+      ],
+      "stack": "Django or FastAPI, Celery, Redis, Flower",
+      "core_skills": [
+        "Celery",
+        "Redis",
+        "retries",
+        "scheduling",
+        "monitoring"
+      ],
+      "skills": [
+        "skill-async-jobs-celery-workers-brokers-and-results",
+        "skill-async-jobs-task-retries-idempotency-and-dead-letters",
+        "skill-async-jobs-scheduled-tasks-celery-beat-cron",
+        "skill-async-jobs-websockets-and-real-time-channels-fastapi-ws"
+      ],
+      "acceptance_scenario": "Given a simulated worker crash before task acknowledgment, When the broker redelivers the occupancy report job for the same date, Then exactly one report row exists for that period.",
+      "honest_portfolio_bullet": "Built Background job pipeline with Celery (Django or FastAPI, Celery, Redis, Flower) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-file-upload-and-processing-service",
+      "slug": "file-upload-processor",
+      "title": "File upload and processing service",
+      "level": "intermediate",
+      "status": "brief",
+      "week_ref": "W32",
+      "milestones": [
+        "M10"
+      ],
+      "stack": "FastAPI, S3-compatible storage, Celery",
+      "core_skills": [
+        "Multipart uploads",
+        "object storage",
+        "async processing"
+      ],
+      "skills": [
+        "skill-security-owasp-top-10",
+        "skill-security-sql-injection-and-parameterised-queries",
+        "skill-security-xss-csrf-and-django-s-protections",
+        "skill-security-password-hashing-and-auth-flows"
+      ],
+      "acceptance_scenario": "Given an unsupported MIME type or oversized fixture, When uploaded to the ingestion endpoint, Then the API rejects it before enqueuing work; a valid file transitions through a visible processing state in isolated storage.",
+      "honest_portfolio_bullet": "Built File upload and processing service (FastAPI, S3-compatible storage, Celery) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-real-time-chat-or-notifications",
+      "slug": "realtime-booking-notifications",
+      "title": "Real-time chat or notifications",
+      "level": "intermediate",
+      "status": "brief",
+      "week_ref": "W30",
+      "milestones": [
+        "M09"
+      ],
+      "stack": "Django Channels or FastAPI WS, Redis",
+      "core_skills": [
+        "WebSockets",
+        "presence",
+        "persistence"
+      ],
+      "skills": [
+        "skill-async-jobs-celery-workers-brokers-and-results",
+        "skill-async-jobs-task-retries-idempotency-and-dead-letters",
+        "skill-async-jobs-scheduled-tasks-celery-beat-cron",
+        "skill-async-jobs-websockets-and-real-time-channels-fastapi-ws"
+      ],
+      "acceptance_scenario": "Given a notification client that disconnects while two booking events occur, When it reconnects with its last seen event ID, Then it recovers both missed events without duplicating already-rendered notifications.",
+      "honest_portfolio_bullet": "Built Real-time chat or notifications (Django Channels or FastAPI WS, Redis) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-booking-system-with-availability-logic",
+      "slug": "booking-availability-system",
+      "title": "Booking system with availability logic",
+      "level": "intermediate",
+      "status": "tested-implementation",
+      "week_ref": "W19",
+      "milestones": [
+        "M06"
+      ],
+      "stack": "Django, Postgres",
+      "core_skills": [
+        "Transactions",
+        "concurrency",
+        "time zones"
+      ],
+      "skills": [
+        "skill-api-design-rest-design-resources-versioning-idempotency",
+        "skill-api-design-pagination-filtering-and-sorting",
+        "skill-api-design-error-contracts-and-status-semantics",
+        "skill-api-design-openapi-and-documentation"
+      ],
+      "acceptance_scenario": "Given one free slot in PostgreSQL, When two authenticated users submit concurrent reservations, Then exactly one receives 201 and one receives 409 slot_taken; after cancellation, a third booking succeeds with a new ID.",
+      "honest_portfolio_bullet": "Built Booking system with availability logic (Django, Postgres) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-django-app-with-a-react-frontend",
+      "slug": "booking-web-ui",
+      "title": "Django app with a React frontend",
+      "level": "intermediate",
+      "status": "tested-implementation",
+      "week_ref": "W25",
+      "milestones": [
+        "M08"
+      ],
+      "stack": "Django, DRF, React, Vite",
+      "core_skills": [
+        "DRF",
+        "CORS",
+        "token auth",
+        "React data fetching"
+      ],
+      "skills": [
+        "skill-frontend-html-and-css-fundamentals",
+        "skill-frontend-javascript-essentials-dom-fetch-async",
+        "skill-frontend-htmx-or-alpine-js",
+        "skill-frontend-tailwind-or-bootstrap"
+      ],
+      "acceptance_scenario": "Given the browser UI switching between rooms or backends while a slow request is in flight, When the stale response arrives after the newer one, Then the UI discards the stale response, renders only the active selection, and supports retry.",
+      "honest_portfolio_bullet": "Built Django app with a React frontend (Django, DRF, React, Vite) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-admin-heavy-internal-tool",
+      "slug": "internal-booking-admin",
+      "title": "Admin-heavy internal tool",
+      "level": "intermediate",
+      "status": "brief",
+      "week_ref": "W16",
+      "milestones": [
+        "M05"
+      ],
+      "stack": "Django, Postgres",
+      "core_skills": [
+        "Django admin customisation",
+        "permissions",
+        "exports"
+      ],
+      "skills": [
+        "skill-django-project-structure-apps-settings",
+        "skill-django-models-and-the-orm",
+        "skill-django-migrations-and-schema-evolution",
+        "skill-django-querysets-select-related-and-prefetch-related"
+      ],
+      "acceptance_scenario": "Given an operator role and a manager role, When an operator views a booking they succeed, When they attempt a manager-only cancellation they receive 403, and authorized changes are audited without logging secrets.",
+      "honest_portfolio_bullet": "Built Admin-heavy internal tool (Django, Postgres) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-api-rate-limiting-and-caching-layer",
+      "slug": "rate-limit-cache-layer",
+      "title": "API rate limiting and caching layer",
+      "level": "intermediate",
+      "status": "brief",
+      "week_ref": "W40",
+      "milestones": [
+        "M12"
+      ],
+      "stack": "Django or FastAPI, Redis",
+      "core_skills": [
+        "Redis",
+        "throttling",
+        "cache invalidation"
+      ],
+      "skills": [],
+      "acceptance_scenario": "Given a cached availability response showing a free slot, When a booking is committed and another client reads stale cache, Then the database invariant still rejects the second write with 409, and quota reset is verified with a controlled clock.",
+      "honest_portfolio_bullet": "Built API rate limiting and caching layer (Django or FastAPI, Redis) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-multi-tenant-saas-starter",
+      "slug": "multi-tenant-booking-saas",
+      "title": "Multi-tenant SaaS starter",
+      "level": "advanced",
+      "status": "brief",
+      "week_ref": "W44",
+      "milestones": [
+        "M13"
+      ],
+      "stack": "Django, Postgres, Stripe",
+      "core_skills": [
+        "Tenant isolation",
+        "subscriptions",
+        "roles",
+        "onboarding"
+      ],
+      "skills": [
+        "skill-architecture-separation-of-concerns-and-layering",
+        "skill-architecture-system-design-fundamentals",
+        "skill-architecture-scaling-statelessness-caching-queues",
+        "skill-architecture-monolith-versus-services"
+      ],
+      "acceptance_scenario": "Given two tenants that both create a room named 'A', When either tenant lists, inspects, exports, or runs background tasks, Then zero cross-tenant rows appear.",
+      "honest_portfolio_bullet": "Built Multi-tenant SaaS starter (Django, Postgres, Stripe) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-full-text-search-over-a-real-corpus",
+      "slug": "full-text-search-corpus",
+      "title": "Full text search over a real corpus",
+      "level": "advanced",
+      "status": "brief",
+      "week_ref": "W12",
+      "milestones": [
+        "M04"
+      ],
+      "stack": "Django, Postgres or OpenSearch",
+      "core_skills": [
+        "Postgres full-text or Elasticsearch",
+        "ranking"
+      ],
+      "skills": [
+        "skill-databases-relational-modelling-and-normalisation",
+        "skill-databases-sql-joins-aggregates-subqueries-window-functio",
+        "skill-databases-postgresql-specifics-jsonb-indexes-constraints",
+        "skill-databases-indexes-and-explain-plans"
+      ],
+      "acceptance_scenario": "Given a small original corpus of room notes and guides, When searched, Then title matches rank above body matches with deterministic tie ordering and zero-match queries show a helpful empty state.",
+      "honest_portfolio_bullet": "Built Full text search over a real corpus (Django, Postgres or OpenSearch) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-async-scraping-and-ingestion-pipeline",
+      "slug": "async-fixture-ingestion",
+      "title": "Async scraping and ingestion pipeline",
+      "level": "advanced",
+      "status": "brief",
+      "week_ref": "W21",
+      "milestones": [
+        "M07"
+      ],
+      "stack": "FastAPI, httpx, Postgres, Celery",
+      "core_skills": [
+        "asyncio",
+        "httpx",
+        "rate limiting",
+        "persistence"
+      ],
+      "skills": [
+        "skill-fastapi-path-operations-parameters-and-routing",
+        "skill-fastapi-pydantic-models-and-validation",
+        "skill-fastapi-dependency-injection-depends",
+        "skill-fastapi-async-endpoints-and-concurrency"
+      ],
+      "acceptance_scenario": "Given a local paginated fixture server that fails transiently on page 2, When the async pipeline runs with bounded concurrency, Then it retries safely, resumes, and deduplicates records by stable ID.",
+      "honest_portfolio_bullet": "Built Async scraping and ingestion pipeline (FastAPI, httpx, Postgres, Celery) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-zero-downtime-migration-on-a-large-table",
+      "slug": "zero-downtime-migration",
+      "title": "Zero-downtime migration on a large table",
+      "level": "advanced",
+      "status": "brief",
+      "week_ref": "W36",
+      "milestones": [
+        "M11"
+      ],
+      "stack": "Django or Alembic, Postgres",
+      "core_skills": [
+        "Migration strategy",
+        "backfill",
+        "cutover"
+      ],
+      "skills": [
+        "skill-deployment-gunicorn-uvicorn-and-process-models",
+        "skill-deployment-nginx-as-a-reverse-proxy",
+        "skill-deployment-static-and-media-file-handling",
+        "skill-deployment-docker-and-docker-compose"
+      ],
+      "acceptance_scenario": "Given a populated bookings table undergoing an expand-backfill-contract migration, When the batch backfill is interrupted and resumed while old readers stay online, Then no rows are lost and the point of irreversible rollback is explicitly documented.",
+      "honest_portfolio_bullet": "Built Zero-downtime migration on a large table (Django or Alembic, Postgres) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-performance-optimisation-case-study",
+      "slug": "query-optimization-case-study",
+      "title": "Performance optimisation case study",
+      "level": "intermediate",
+      "status": "tested-implementation",
+      "week_ref": "W39",
+      "milestones": [
+        "M12"
+      ],
+      "stack": "django-debug-toolbar, Locust, Postgres",
+      "core_skills": [
+        "Profiling",
+        "N+1",
+        "indexes",
+        "caching",
+        "load testing"
+      ],
+      "skills": [],
+      "acceptance_scenario": "Given the slot-and-room list endpoint with an intentional N+1 pattern versus an optimized join/prefetch version, When measured at two page sizes, Then response payloads stay identical while query counts drop from O(N) to O(1) with raw measurements recorded.",
+      "honest_portfolio_bullet": "Built Performance optimisation case study (django-debug-toolbar, Locust, Postgres) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-containerised-stack-with-docker-compose",
+      "slug": "docker-compose-booking-stack",
+      "title": "Containerised stack with docker-compose",
+      "level": "intermediate",
+      "status": "brief",
+      "week_ref": "W34",
+      "milestones": [
+        "M11"
+      ],
+      "stack": "Docker, Postgres, Redis, worker",
+      "core_skills": [
+        "Docker",
+        "Compose",
+        "environment config",
+        "healthchecks"
+      ],
+      "skills": [
+        "skill-deployment-gunicorn-uvicorn-and-process-models",
+        "skill-deployment-nginx-as-a-reverse-proxy",
+        "skill-deployment-static-and-media-file-handling",
+        "skill-deployment-docker-and-docker-compose"
+      ],
+      "acceptance_scenario": "Given docker-compose with isolated DRF, FastAPI, PostgreSQL, and Nginx services, When started twice, Then migrations and seeds remain idempotent, and stopping/starting preserves user bookings unless volumes are explicitly pruned.",
+      "honest_portfolio_bullet": "Built Containerised stack with docker-compose (Docker, Postgres, Redis, worker) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-ci-cd-pipeline-with-tests-and-deploy",
+      "slug": "ci-cd-quality-pipeline",
+      "title": "CI/CD pipeline with tests and deploy",
+      "level": "intermediate",
+      "status": "brief",
+      "week_ref": "W36",
+      "milestones": [
+        "M11"
+      ],
+      "stack": "GitHub Actions, Docker, any host",
+      "core_skills": [
+        "GitHub Actions",
+        "pytest",
+        "linting",
+        "deployment"
+      ],
+      "skills": [
+        "skill-deployment-gunicorn-uvicorn-and-process-models",
+        "skill-deployment-nginx-as-a-reverse-proxy",
+        "skill-deployment-static-and-media-file-handling",
+        "skill-deployment-docker-and-docker-compose"
+      ],
+      "acceptance_scenario": "Given a repository CI workflow and an isolated fixture containing a failing test, When the pipeline runs, Then the check fails and blocks release preparation while external deployment remains disabled by default.",
+      "honest_portfolio_bullet": "Built CI/CD pipeline with tests and deploy (GitHub Actions, Docker, any host) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-security-hardening-pass",
+      "slug": "security-hardening-pass",
+      "title": "Security hardening pass",
+      "level": "advanced",
+      "status": "brief",
+      "week_ref": "W33",
+      "milestones": [
+        "M10"
+      ],
+      "stack": "Django check --deploy, Bandit, pip-audit",
+      "core_skills": [
+        "OWASP",
+        "deploy checklist",
+        "headers",
+        "rate limits",
+        "scanning"
+      ],
+      "skills": [
+        "skill-security-owasp-top-10",
+        "skill-security-sql-injection-and-parameterised-queries",
+        "skill-security-xss-csrf-and-django-s-protections",
+        "skill-security-password-hashing-and-auth-flows"
+      ],
+      "acceptance_scenario": "Given a synthetic production configuration with DEBUG enabled and permissive cookies/origins, When the hardening audit runs, Then insecure defaults are rejected at startup and verified by defensive tests without exposing credentials.",
+      "honest_portfolio_bullet": "Built Security hardening pass (Django check --deploy, Bandit, pip-audit) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-observability-for-a-live-app",
+      "slug": "live-app-observability",
+      "title": "Observability for a live app",
+      "level": "intermediate",
+      "status": "brief",
+      "week_ref": "W37",
+      "milestones": [
+        "M11"
+      ],
+      "stack": "Sentry, structlog, Grafana or Better Stack",
+      "core_skills": [
+        "Sentry",
+        "structured logs",
+        "uptime",
+        "alerting"
+      ],
+      "skills": [
+        "skill-deployment-gunicorn-uvicorn-and-process-models",
+        "skill-deployment-nginx-as-a-reverse-proxy",
+        "skill-deployment-static-and-media-file-handling",
+        "skill-deployment-docker-and-docker-compose"
+      ],
+      "acceptance_scenario": "Given a controlled server error triggered on a booking endpoint, When traced from the client-visible request ID to structured logs, Then the error is diagnosable without leaking secrets and the simulated alert clears after recovery.",
+      "honest_portfolio_bullet": "Built Observability for a live app (Sentry, structlog, Grafana or Better Stack) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-public-api-with-docs-keys-and-quotas",
+      "slug": "public-api-keys-quotas",
+      "title": "Public API with docs, keys and quotas",
+      "level": "advanced",
+      "status": "brief",
+      "week_ref": "W31",
+      "milestones": [
+        "M10"
+      ],
+      "stack": "FastAPI or DRF, Redis, Postgres",
+      "core_skills": [
+        "API keys",
+        "throttling",
+        "versioning",
+        "OpenAPI"
+      ],
+      "skills": [
+        "skill-security-owasp-top-10",
+        "skill-security-sql-injection-and-parameterised-queries",
+        "skill-security-xss-csrf-and-django-s-protections",
+        "skill-security-password-hashing-and-auth-flows"
+      ],
+      "acceptance_scenario": "Given two isolated demo API keys with separate quotas, When one key is revoked, Then its requests fail with 401 while the second key continues working and neither key appears in URLs, examples, or logs.",
+      "honest_portfolio_bullet": "Built Public API with docs, keys and quotas (FastAPI or DRF, Redis, Postgres) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-migrate-a-flask-app-to-fastapi-or-django",
+      "slug": "flask-to-fastapi-migration",
+      "title": "Migrate a Flask app to FastAPI or Django",
+      "level": "advanced",
+      "status": "brief",
+      "week_ref": "W21",
+      "milestones": [
+        "M07"
+      ],
+      "stack": "Flask, target framework, tests",
+      "core_skills": [
+        "Assessment",
+        "parity testing",
+        "incremental cutover"
+      ],
+      "skills": [
+        "skill-fastapi-path-operations-parameters-and-routing",
+        "skill-fastapi-pydantic-models-and-validation",
+        "skill-fastapi-dependency-injection-depends",
+        "skill-fastapi-async-endpoints-and-concurrency"
+      ],
+      "acceptance_scenario": "Given a small original Flask booking endpoint with a behavior test suite, When migrated to FastAPI, Then the same tests pass and any deliberate status/validation differences are documented.",
+      "honest_portfolio_bullet": "Built Migrate a Flask app to FastAPI or Django (Flask, target framework, tests) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-open-source-contribution-to-a-python-project",
+      "slug": "open-source-pr-practice",
+      "title": "Open-source contribution to a Python project",
+      "level": "intermediate",
+      "status": "brief",
+      "week_ref": "W49",
+      "milestones": [
+        "M14"
+      ],
+      "stack": "Django, FastAPI, or a library you use",
+      "core_skills": [
+        "Reading unfamiliar code",
+        "tests",
+        "code review"
+      ],
+      "skills": [
+        "skill-operations-logging-and-structured-logs",
+        "skill-operations-error-tracking-sentry",
+        "skill-operations-performance-profiling-django-debug-toolbar-py",
+        "skill-operations-monitoring-and-alerting"
+      ],
+      "acceptance_scenario": "Given a real small documentation or test gap in this repository, When a contributor prepares a minimal local diff with a regression test and PR description, Then all checks pass locally with external submission kept optional.",
+      "honest_portfolio_bullet": "Built Open-source contribution to a Python project (Django, FastAPI, or a library you use) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    },
+    {
+      "id": "project-clone-of-a-product-you-actually-use",
+      "slug": "original-room-scheduler",
+      "title": "Clone of a product you actually use",
+      "level": "advanced",
+      "status": "brief",
+      "week_ref": "W51",
+      "milestones": [
+        "M14"
+      ],
+      "stack": "Your choice of Python stack",
+      "core_skills": [
+        "Whatever the product requires",
+        "end to end"
+      ],
+      "skills": [
+        "skill-operations-logging-and-structured-logs",
+        "skill-operations-error-tracking-sentry",
+        "skill-operations-performance-profiling-django-debug-toolbar-py",
+        "skill-operations-monitoring-and-alerting"
+      ],
+      "acceptance_scenario": "Given an original room-scheduling workflow with synthetic data and original branding, When navigated using keyboard-only controls on narrow and desktop viewports, Then every core booking state meets documented accessibility criteria.",
+      "honest_portfolio_bullet": "Built Clone of a product you actually use (Your choice of Python stack) verified by automated acceptance tests covering both happy-path and failure scenarios."
+    }
+  ]
+}

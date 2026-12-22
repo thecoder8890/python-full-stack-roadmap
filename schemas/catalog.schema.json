@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": 1,
+  "title": "Python Full Stack Roadmap Public Catalog Schema",
+  "controlled_vocabularies": {
+    "kind": [
+      "course",
+      "video",
+      "github",
+      "book_doc",
+      "tool",
+      "practice_lab",
+      "community",
+      "lets_code_resource",
+      "company_lead"
+    ],
+    "level": [
+      "beginner",
+      "intermediate",
+      "advanced",
+      "foundation",
+      "core",
+      "all",
+      "unknown"
+    ],
+    "cost": [
+      "free",
+      "free_audit",
+      "free_tier",
+      "paid",
+      "unknown"
+    ],
+    "certificate": [
+      "free",
+      "paid",
+      "none",
+      "unknown"
+    ],
+    "review_status": [
+      "unchecked",
+      "reviewed",
+      "held"
+    ],
+    "disposition": [
+      "accepted",
+      "merged",
+      "held",
+      "excluded"
+    ],
+    "project_status": [
+      "tested-implementation",
+      "runnable-starter",
+      "brief"
+    ]
+  },
+  "required_fields": {
+    "resource": [
+      "id",
+      "kind",
+      "title",
+      "provider",
+      "url",
+      "topics",
+      "level",
+      "cost",
+      "certificate",
+      "reason",
+      "milestones",
+      "contexts",
+      "review_status",
+      "checked_on"
+    ],
+    "skill": [
+      "id",
+      "category",
+      "title",
+      "level",
+      "i_can",
+      "evidence_task",
+      "milestones",
+      "projects"
+    ],
+    "project": [
+      "id",
+      "slug",
+      "title",
+      "level",
+      "status",
+      "milestones",
+      "acceptance_scenario",
+      "skills"
+    ],
+    "interview": [
+      "id",
+      "category",
+      "difficulty",
+      "question",
+      "follow_up",
+      "spoken_answer",
+      "deeper_answer",
+      "common_mistake",
+      "practice_task",
+      "scoring_guide"
+    ]
+  }
+}

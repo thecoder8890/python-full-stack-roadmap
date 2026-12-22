@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Room Booking Demo — DRF vs FastAPI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Room Booking Demo</h1>
+    <p class="subtitle">Run the same booking contract against Django REST Framework or FastAPI.</p>
+  </header>
+
+  <main class="container">
+    <section class="panel controls" aria-label="Backend and account controls">
+      <div class="control-group">
+        <label for="backend-select">Backend</label>
+        <select id="backend-select" aria-describedby="backend-note">
+          <option value="/fastapi">FastAPI (/fastapi)</option>
+          <option value="/drf">Django REST Framework (/drf)</option>
+        </select>
+        <small id="backend-note">Each backend uses its own isolated database. Switching clears session state.</small>
+      </div>
+
+      <form id="login-form" class="login-form" aria-label="Local demo sign in">
+        <label for="username-select">Demo User</label>
+        <select id="username-select">
+          <option value="alice">alice</option>
+          <option value="bob">bob</option>
+        </select>
+        <button type="submit" id="login-btn">Sign in</button>
+        <button type="button" id="logout-btn" hidden>Sign out</button>
+      </form>
+    </section>
+
+    <div id="status-banner" class="status-banner" role="status" aria-live="polite" tabindex="-1"></div>
+
+    <section class="panel" aria-labelledby="slots-heading">
+      <div class="panel-header">
+        <h2 id="slots-heading">Available Slots (UTC)</h2>
+        <button type="button" id="refresh-btn">Refresh</button>
+      </div>
+      <div id="slots-loading" hidden>Loading slots…</div>
+      <div id="slots-empty" hidden>
+        <p>No upcoming slots available.</p>
+        <button type="button" id="empty-refresh-btn">Refresh inventory</button>
+      </div>
+      <ul id="slot-list" class="slot-list" role="radiogroup" aria-label="Room time slots"></ul>
+      <div class="actions">
+        <button type="button" id="book-btn" disabled>Confirm Reservation</button>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="bookings-heading">
+      <h2 id="bookings-heading">Your Active Bookings</h2>
+      <p id="bookings-signed-out">Sign in to view or cancel your reservations.</p>
+      <ul id="booking-list" class="booking-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

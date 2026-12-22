@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "source_edition": "2026",
+  "sheets_audited": 14,
+  "content_sheets": 13,
+  "totals": {
+    "source_rows": 785,
+    "hyperlink_cells": 566,
+    "exact_targets": 500,
+    "accepted_rows": 719,
+    "merged_rows": 66,
+    "held_rows": 0,
+    "excluded_rows": 0,
+    "canonical_resources": 361,
+    "canonical_companies": 139,
+    "published_records": 719
+  },
+  "by_sheet": [
+    {
+      "sheet": "Skills Matrix",
+      "headers": [
+        "Category",
+        "Skill",
+        "Level",
+        "Why it matters",
+        "How it shows up in hiring"
+      ],
+      "source_rows": 99,
+      "accepted": 99,
+      "merged": 0,
+      "held": 0,
+      "excluded": 0,
+      "hyperlink_cells": 0,
+      "published_records": 99
+    },
+    {
+      "sheet": "Roadmap",
+      "headers": [
+        "Phase",
+        "Timeline",
+        "Theme",
+        "What to learn",
+        "What to build",
+        "Milestone / proof"
+      ],
+      "source_rows": 14,
+      "accepted": 14,
+      "merged": 0,
+      "held": 0,
+      "excluded": 0,
+      "hyperlink_cells": 0,
+      "published_records": 14
+    },
+    {
+      "sheet": "Free Courses",
+      "headers": [
+        "Course",
+        "Provider",
+        "Level",
+        "Track",
+        "Format",
+        "Cost",
+        "Certificate",
+        "Link"
+      ],
+      "source_rows": 75,
+      "accepted": 75,
+      "merged": 0,
+      "held": 0,
+      "excluded": 0,
+      "hyperlink_cells": 75,
+      "published_records": 75
+    },
+    {
+      "sheet": "YouTube",
+      "headers": [
+        "Topic",
+        "Title",
+        "Creator",
+        "Type",
+        "Level",
+        "Link"
+      ],
+      "source_rows": 55,
+      "accepted": 55,
+      "merged": 0,
+      "held": 0,
+      "excluded": 0,
+      "hyperlink_cells": 55,
+      "published_records": 55
+    },
+    {
+      "sheet": "GitHub Resources",
+      "headers": [
+        "Repo",
+        "Owner",
+        "Type",
+        "What is inside it",
+        "Best for",
+        "Link"
+      ],
+      "source_rows": 51,
+      "accepted": 49,
+      "merged": 2,
+      "held": 0,
+      "excluded": 0,
+      "hyperlink_cells": 51,
+      "published_records": 49
+    },
+    {
+      "sheet": "Books & Docs",
+      "headers": [
+        "Title",
+        "Author / Owner",
+        "Type",
+        "Level",
+        "Free?",
+        "Why it matters",
+        "Link"
+      ],
+      "source_rows": 44,
+      "accepted": 33,
+      "merged": 11,
+      "held": 0,
+      "excluded": 0,
+      "hyperlink_cells": 44,
+      "published_records": 33
+    },
+    {
+      "sheet": "Tools & Libraries",
+      "headers": [
+        "Tool",
+        "Category",
+        "What it does",
+        "When you would use it",
+        "Free tier",
+        "Link"
+      ],
+      "source_rows": 82,
+      "accepted": 70,
+      "merged": 12,
+      "held": 0,
+      "excluded": 0,
+      "hyperlink_cells": 82,
+      "published_records": 70
+    },
+    {
+      "sheet": "Projects",
+      "headers": [
+        "Project",
+        "Level",
+        "Core skills",
+        "Stack",
+        "What it proves to a recruiter",
+        "Upgrade to stand out"
+      ],
+      "source_rows": 30,
+      "accepted": 30,
+      "merged": 0,
+      "held": 0,
+      "excluded": 0,
+      "hyperlink_cells": 0,
+      "published_records": 30
+    },
+    {
+      "sheet": "Practice & Labs",
+      "headers": [
+        "Resource",
+        "Type",
+        "What it is",
+        "Best used for",
+        "Link"
+      ],
+      "source_rows": 37,
+      "accepted": 17,
+      "merged": 20,
+      "held": 0,
+      "excluded": 0,
+      "hyperlink_cells": 37,
+      "published_records": 17
+    },
+    {
+      "sheet": "Interview Prep",
+      "headers": [
+        "Category",
+        "Question",
+        "What they are really testing",
+        "Difficulty"
+      ],
+      "source_rows": 76,
+      "accepted": 76,
+      "merged": 0,
+      "held": 0,
+      "excluded": 0,
+      "hyperlink_cells": 0,
+      "published_records": 76
+    },
+    {
+      "sheet": "Communities",
+      "headers": [
+        "Name",
+        "Type",
+        "Platform",
+        "Why it is worth your time",
+        "Link"
+      ],
+      "source_rows": 37,
+      "accepted": 31,
+      "merged": 6,
+      "held": 0,
+      "excluded": 0,
+      "hyperlink_cells": 37,
+      "published_records": 31
+    },
+    {
+      "sheet": "Companies Hiring",
+      "headers": [
+        "Company",
+        "Category",
+        "Region / main hubs",
+        "Python focus",
+        "Early-career friendly",
+        "Careers link"
+      ],
+      "source_rows": 151,
+      "accepted": 139,
+      "merged": 12,
+      "held": 0,
+      "excluded": 0,
+      "hyperlink_cells": 151,
+      "published_records": 139
+    },
+    {
+      "sheet": "Lets Code Resources",
+      "headers": [
+        "Resource",
+        "Category",
+        "What it does",
+        "Use it when",
+        "Link"
+      ],
+      "source_rows": 34,
+      "accepted": 31,
+      "merged": 3,
+      "held": 0,
+      "excluded": 0,
+      "hyperlink_cells": 34,
+      "published_records": 31
+    }
+  ]
+}

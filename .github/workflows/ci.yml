@@ -1,0 +1,38 @@
+name: Repository Quality Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate public JSON catalog
+        run: python3 scripts/validate_data.py
+      - name: Check generated docs for drift
+        run: python3 scripts/generate_docs.py --check
+      - name: Check internal links and anchors
+        run: python3 scripts/check_links.py
+      - name: Run first-booking CLI unit tests
+        run: python3 -m unittest discover -s examples/first-booking -v
+      - name: Run database concurrency and query optimization checks
+        run: |
+          python3 -m unittest examples.booking.contract.test_contract.DatabaseConcurrencyIntegrationTests -v
+          python3 examples/booking/query_optimization_demo.py
+      - name: Install openpyxl and run R01-R15 regression tests
+        run: |
+          pip install openpyxl
+          python3 -m unittest discover -s tests -v
+      - name: Run FastAPI C01-C14 contract suite
+        run: |
+          pip install -r examples/booking/fastapi/requirements.txt
+          python3 -m unittest examples/booking/contract/test_contract.py -v

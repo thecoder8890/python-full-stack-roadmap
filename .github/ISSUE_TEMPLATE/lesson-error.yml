@@ -1,0 +1,17 @@
+name: Lesson or Exercise Error
+description: Report an unclear step, broken command, or technical inaccuracy in a roadmap chapter or example.
+labels: ["curriculum"]
+body:
+  - type: input
+    id: file_path
+    attributes:
+      label: Affected File Path
+      placeholder: examples/first-booking/README.md
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Command Run, Expected Output & Observed Output
+    validations:
+      required: true

@@ -1,0 +1,1257 @@
+{
+  "schema_version": 1,
+  "editorial_convention": "Shared boundary weeks in the source timeline (e.g., Weeks 1-4 and 4-6) represent transitions: close the earlier milestone and preview the next. The public checklist assigns 52 unique week numbers (W01-W52).",
+  "phases_count": 7,
+  "milestones": [
+    {
+      "id": "M01",
+      "slug": "01-python-properly",
+      "phase": "Phase 0",
+      "source_timeline": "Weeks 1-4",
+      "theme": "Python properly",
+      "objective": "Write clean standard-library Python scripts with strict input validation, predictable exit codes, and zero external dependencies.",
+      "prerequisites": [
+        "None — works before installing pip, Docker, or a database."
+      ],
+      "estimated_effort": "6–10 hours/week (practice), +1 hour one-time Python install",
+      "week_ids": [
+        "W01",
+        "W02",
+        "W03",
+        "W04"
+      ],
+      "weeks": [
+        {
+          "id": "W01",
+          "milestone_id": "M01",
+          "assignment": "Run the duplicate checker and trace the first four rows",
+          "evidence": "A passing clean run and an explanation of the duplicate exit code",
+          "task_id": "w01-run-the-duplicate-checker-an"
+        },
+        {
+          "id": "W02",
+          "milestone_id": "M01",
+          "assignment": "Build a file organizer with a dry run",
+          "evidence": "A temporary directory test showing collisions leave originals intact",
+          "task_id": "w02-build-a-file-organizer-with"
+        },
+        {
+          "id": "W03",
+          "milestone_id": "M01",
+          "assignment": "Create a local HTTP client for a fixture server",
+          "evidence": "Successful JSON parsing and a handled timeout",
+          "task_id": "w03-create-a-local-http-client-f"
+        },
+        {
+          "id": "W04",
+          "milestone_id": "M01",
+          "assignment": "Turn the checker into a CSV report generator",
+          "evidence": "Three repeatable CLI demos with sample files",
+          "task_id": "w04-turn-the-checker-into-a-csv"
+        }
+      ],
+      "project_ids": [
+        "project-cli-tool-packaged-and-published"
+      ]
+    },
+    {
+      "id": "M02",
+      "slug": "02-the-web-and-your-tools",
+      "phase": "Phase 0",
+      "source_timeline": "Weeks 4-6",
+      "theme": "The web and your tools",
+      "objective": "Trace DNS, HTTP methods, status codes, JSON payloads, and Git branches/diffs without guessing.",
+      "prerequisites": [
+        "M01"
+      ],
+      "estimated_effort": "5–8 hours/week",
+      "week_ids": [
+        "W05",
+        "W06"
+      ],
+      "weeks": [
+        {
+          "id": "W05",
+          "milestone_id": "M02",
+          "assignment": "Trace DNS, HTTP and JSON using a local endpoint and a diagram",
+          "evidence": "Annotated request, response and explanation of where DNS is bypassed on localhost",
+          "task_id": "w05-trace-dns-http-and-json-usin"
+        },
+        {
+          "id": "W06",
+          "milestone_id": "M02",
+          "assignment": "Practice branches, diffs, reviews and documentation",
+          "evidence": "A clean local change series with meaningful history, no artificial commit quota",
+          "task_id": "w06-practice-branches-diffs-revi"
+        }
+      ],
+      "project_ids": [
+        "project-weather-or-news-dashboard-from-a-public-api"
+      ]
+    },
+    {
+      "id": "M03",
+      "slug": "03-python-at-a-professional-level",
+      "phase": "Phase 1",
+      "source_timeline": "Weeks 6-9",
+      "theme": "Python at a professional level",
+      "objective": "Package a typed CLI with pyproject.toml, pytest fixtures, generators, context managers, and local CI checks.",
+      "prerequisites": [
+        "M01",
+        "M02"
+      ],
+      "estimated_effort": "6–10 hours/week",
+      "week_ids": [
+        "W07",
+        "W08",
+        "W09"
+      ],
+      "weeks": [
+        {
+          "id": "W07",
+          "milestone_id": "M03",
+          "assignment": "Package one CLI with a console entry point and type annotations",
+          "evidence": "Install and run from a new virtual environment",
+          "task_id": "w07-package-one-cli-with-a-conso"
+        },
+        {
+          "id": "W08",
+          "milestone_id": "M03",
+          "assignment": "Add fixtures, parametrization, generators and context managers",
+          "evidence": "Test output including an exception that still closes the file",
+          "task_id": "w08-add-fixtures-parametrization"
+        },
+        {
+          "id": "W09",
+          "milestone_id": "M03",
+          "assignment": "Add local lint, type and test commands with a CI workflow",
+          "evidence": "A reproducible local run and workflow validation",
+          "task_id": "w09-add-local-lint-type-and-test"
+        }
+      ],
+      "project_ids": [
+        "project-cli-tool-packaged-and-published"
+      ]
+    },
+    {
+      "id": "M04",
+      "slug": "04-databases-and-sql",
+      "phase": "Phase 1",
+      "source_timeline": "Weeks 9-12",
+      "theme": "Databases and SQL",
+      "objective": "Model rooms, slots, users, and bookings relationally; enforce invariants in PostgreSQL and read EXPLAIN plans.",
+      "prerequisites": [
+        "M03"
+      ],
+      "estimated_effort": "6–10 hours/week",
+      "week_ids": [
+        "W10",
+        "W11",
+        "W12"
+      ],
+      "weeks": [
+        {
+          "id": "W10",
+          "milestone_id": "M04",
+          "assignment": "Model rooms, slots, users and bookings",
+          "evidence": "Entity diagram with keys and invalid cases",
+          "task_id": "w10-model-rooms-slots-users-and"
+        },
+        {
+          "id": "W11",
+          "milestone_id": "M04",
+          "assignment": "Write 30 SQL exercises with seed data",
+          "evidence": "Ten filters and joins, ten aggregates, five window queries and five transaction or constraint exercises",
+          "task_id": "w11-write-30-sql-exercises-with"
+        },
+        {
+          "id": "W12",
+          "milestone_id": "M04",
+          "assignment": "Inspect plans before and after one index",
+          "evidence": "Two saved plans and a reason for retaining or dropping the index",
+          "task_id": "w12-inspect-plans-before-and-aft"
+        }
+      ],
+      "project_ids": [
+        "project-booking-system-with-availability-logic"
+      ]
+    },
+    {
+      "id": "M05",
+      "slug": "05-django-core",
+      "phase": "Phase 2",
+      "source_timeline": "Weeks 12-17",
+      "theme": "Django core",
+      "objective": "Build a server-rendered, authenticated Django booking workflow with migrations, forms, admin, and ownership checks.",
+      "prerequisites": [
+        "M04"
+      ],
+      "estimated_effort": "8–12 hours/week",
+      "week_ids": [
+        "W13",
+        "W14",
+        "W15",
+        "W16",
+        "W17"
+      ],
+      "weeks": [
+        {
+          "id": "W13",
+          "milestone_id": "M05",
+          "assignment": "Create a Django project and configure development settings",
+          "evidence": "A passing application check and a rendered home page",
+          "task_id": "w13-create-a-django-project-and"
+        },
+        {
+          "id": "W14",
+          "milestone_id": "M05",
+          "assignment": "Implement models, migrations and seed commands",
+          "evidence": "A blank database populated twice with stable counts",
+          "task_id": "w14-implement-models-migrations"
+        },
+        {
+          "id": "W15",
+          "milestone_id": "M05",
+          "assignment": "Create forms, views and server-rendered CRUD",
+          "evidence": "Happy path plus an invalid form that preserves entered values",
+          "task_id": "w15-create-forms-views-and-serve"
+        },
+        {
+          "id": "W16",
+          "milestone_id": "M05",
+          "assignment": "Add login, ownership checks and admin search",
+          "evidence": "Tests proving a second user cannot edit the first user's data",
+          "task_id": "w16-add-login-ownership-checks-a"
+        },
+        {
+          "id": "W17",
+          "milestone_id": "M05",
+          "assignment": "Finish the server-rendered booking flow",
+          "evidence": "A walkthrough from sign-in to cancellation and a permission test",
+          "task_id": "w17-finish-the-server-rendered-b"
+        }
+      ],
+      "project_ids": [
+        "project-personal-portfolio-with-a-django-blog",
+        "project-to-do-app-with-user-accounts"
+      ]
+    },
+    {
+      "id": "M06",
+      "slug": "06-django-rest-framework",
+      "phase": "Phase 2",
+      "source_timeline": "Weeks 17-20",
+      "theme": "Django REST Framework",
+      "objective": "Expose the shared booking API contract in DRF with normalized error shapes, object permissions, OpenAPI docs, and contract tests.",
+      "prerequisites": [
+        "M05"
+      ],
+      "estimated_effort": "8–12 hours/week",
+      "week_ids": [
+        "W18",
+        "W19",
+        "W20"
+      ],
+      "weeks": [
+        {
+          "id": "W18",
+          "milestone_id": "M06",
+          "assignment": "Expose serializers and list endpoints in DRF",
+          "evidence": "Example responses matching the agreed schema",
+          "task_id": "w18-expose-serializers-and-list"
+        },
+        {
+          "id": "W19",
+          "milestone_id": "M06",
+          "assignment": "Implement authenticated booking and cancellation",
+          "evidence": "Tests for success, conflict and denied access",
+          "task_id": "w19-implement-authenticated-book"
+        },
+        {
+          "id": "W20",
+          "milestone_id": "M06",
+          "assignment": "Write OpenAPI examples and reusable contract tests",
+          "evidence": "A client can complete the flow using the documented contract",
+          "task_id": "w20-write-openapi-examples-and-r"
+        }
+      ],
+      "project_ids": [
+        "project-rest-api-with-drf-full-crud-and-relationships"
+      ]
+    },
+    {
+      "id": "M07",
+      "slug": "07-fastapi-and-async",
+      "phase": "Phase 3",
+      "source_timeline": "Weeks 20-23",
+      "theme": "FastAPI and async",
+      "objective": "Rebuild the identical booking contract in FastAPI with Pydantic validation, dependency injection, and transaction isolation, then compare trade-offs.",
+      "prerequisites": [
+        "M06"
+      ],
+      "estimated_effort": "8–12 hours/week",
+      "week_ids": [
+        "W21",
+        "W22",
+        "W23"
+      ],
+      "weeks": [
+        {
+          "id": "W21",
+          "milestone_id": "M07",
+          "assignment": "Build the equivalent FastAPI routes",
+          "evidence": "Matching success responses against its own seeded database",
+          "task_id": "w21-build-the-equivalent-fastapi"
+        },
+        {
+          "id": "W22",
+          "milestone_id": "M07",
+          "assignment": "Add request validation, dependency injection and transaction handling",
+          "evidence": "Failure responses match the shared error format",
+          "task_id": "w22-add-request-validation-depen"
+        },
+        {
+          "id": "W23",
+          "milestone_id": "M07",
+          "assignment": "Compare both backends on the same workload",
+          "evidence": "A reproducible script with honest results or an explicit unmeasured status",
+          "task_id": "w23-compare-both-backends-on-the"
+        }
+      ],
+      "project_ids": [
+        "project-same-api-rebuilt-in-fastapi"
+      ]
+    },
+    {
+      "id": "M08",
+      "slug": "08-frontend-enough-to-ship",
+      "phase": "Phase 3",
+      "source_timeline": "Weeks 23-26",
+      "theme": "Frontend enough to ship",
+      "objective": "Build an accessible HTML/CSS/JS booking UI that switches between DRF and FastAPI and handles race-safe loading, conflicts, and errors.",
+      "prerequisites": [
+        "M06",
+        "M07"
+      ],
+      "estimated_effort": "6–10 hours/week",
+      "week_ids": [
+        "W24",
+        "W25",
+        "W26"
+      ],
+      "weeks": [
+        {
+          "id": "W24",
+          "milestone_id": "M08",
+          "assignment": "Build a semantic form and keyboard-accessible slot list",
+          "evidence": "A complete keyboard-only reservation flow",
+          "task_id": "w24-build-a-semantic-form-and-ke"
+        },
+        {
+          "id": "W25",
+          "milestone_id": "M08",
+          "assignment": "Handle asynchronous loading, errors and backend changes",
+          "evidence": "A delayed response cannot overwrite the new backend's data",
+          "task_id": "w25-handle-asynchronous-loading"
+        },
+        {
+          "id": "W26",
+          "milestone_id": "M08",
+          "assignment": "Finish the responsive UI and compare optional React or HTMX approaches",
+          "evidence": "Mobile and desktop checks covering empty and conflict states",
+          "task_id": "w26-finish-the-responsive-ui-and"
+        }
+      ],
+      "project_ids": [
+        "project-django-app-with-a-react-frontend",
+        "project-blog-with-htmx-interactivity"
+      ]
+    },
+    {
+      "id": "M09",
+      "slug": "09-background-work-and-real-time",
+      "phase": "Phase 4",
+      "source_timeline": "Weeks 26-30",
+      "theme": "Background work and real-time",
+      "objective": "Offload post-commit booking notifications to idempotent workers, add scheduled reports, and converge live updates across tabs.",
+      "prerequisites": [
+        "M07",
+        "M08"
+      ],
+      "estimated_effort": "8–12 hours/week",
+      "week_ids": [
+        "W27",
+        "W28",
+        "W29",
+        "W30"
+      ],
+      "weeks": [
+        {
+          "id": "W27",
+          "milestone_id": "M09",
+          "assignment": "Move a confirmation task to a worker",
+          "evidence": "A committed booking triggers one local notification",
+          "task_id": "w27-move-a-confirmation-task-to"
+        },
+        {
+          "id": "W28",
+          "milestone_id": "M09",
+          "assignment": "Make repeated jobs safe and add retry limits",
+          "evidence": "Replaying an event produces one observable result",
+          "task_id": "w28-make-repeated-jobs-safe-and"
+        },
+        {
+          "id": "W29",
+          "milestone_id": "M09",
+          "assignment": "Create a scheduled occupancy report",
+          "evidence": "A fixed time window gives reproducible totals",
+          "task_id": "w29-create-a-scheduled-occupancy"
+        },
+        {
+          "id": "W30",
+          "milestone_id": "M09",
+          "assignment": "Add a live update or polling fallback",
+          "evidence": "Two tabs converge after a reservation and a reconnect",
+          "task_id": "w30-add-a-live-update-or-polling"
+        }
+      ],
+      "project_ids": [
+        "project-background-job-pipeline-with-celery",
+        "project-real-time-chat-or-notifications"
+      ]
+    },
+    {
+      "id": "M10",
+      "slug": "10-security-and-quality",
+      "phase": "Phase 4",
+      "source_timeline": "Weeks 30-33",
+      "theme": "Security and quality",
+      "objective": "Audit trust boundaries, sessions, CSRF, authorization negative tests, and redacted production settings.",
+      "prerequisites": [
+        "M09"
+      ],
+      "estimated_effort": "6–10 hours/week",
+      "week_ids": [
+        "W31",
+        "W32",
+        "W33"
+      ],
+      "weeks": [
+        {
+          "id": "W31",
+          "milestone_id": "M10",
+          "assignment": "Review data boundaries, sessions, CSRF and input handling",
+          "evidence": "A data-flow diagram with a named safeguard per boundary",
+          "task_id": "w31-review-data-boundaries-sessi"
+        },
+        {
+          "id": "W32",
+          "milestone_id": "M10",
+          "assignment": "Test authorization and unhappy paths",
+          "evidence": "Focused negative tests and a rationale for omitted cases",
+          "task_id": "w32-test-authorization-and-unhap"
+        },
+        {
+          "id": "W33",
+          "milestone_id": "M10",
+          "assignment": "Audit environment configuration and deployment settings",
+          "evidence": "Redacted checklist with fixes and remaining risks",
+          "task_id": "w33-audit-environment-configurat"
+        }
+      ],
+      "project_ids": [
+        "project-security-hardening-pass"
+      ]
+    },
+    {
+      "id": "M11",
+      "slug": "11-deployment-and-operations",
+      "phase": "Phase 5",
+      "source_timeline": "Weeks 33-37",
+      "theme": "Deployment and operations",
+      "objective": "Containerize both stacks behind a reverse proxy with readiness probes, rollback rehearsals, and structured request-ID logs.",
+      "prerequisites": [
+        "M10"
+      ],
+      "estimated_effort": "8–12 hours/week",
+      "week_ids": [
+        "W34",
+        "W35",
+        "W36",
+        "W37"
+      ],
+      "weeks": [
+        {
+          "id": "W34",
+          "milestone_id": "M11",
+          "assignment": "Containerize application processes and configure readiness",
+          "evidence": "Local startup from an empty project-specific volume",
+          "task_id": "w34-containerize-application-pro"
+        },
+        {
+          "id": "W35",
+          "milestone_id": "M11",
+          "assignment": "Add a reverse proxy and static file strategy",
+          "evidence": "Successful asset loads and service routing",
+          "task_id": "w35-add-a-reverse-proxy-and-stat"
+        },
+        {
+          "id": "W36",
+          "milestone_id": "M11",
+          "assignment": "Prepare a deployment workflow and a rollback rehearsal",
+          "evidence": "A local dry run and documented approval steps",
+          "task_id": "w36-prepare-a-deployment-workflo"
+        },
+        {
+          "id": "W37",
+          "milestone_id": "M11",
+          "assignment": "Instrument health, errors and latency",
+          "evidence": "A controlled local failure produces a useful sanitized log",
+          "task_id": "w37-instrument-health-errors-and"
+        }
+      ],
+      "project_ids": [
+        "project-containerised-stack-with-docker-compose",
+        "project-ci-cd-pipeline-with-tests-and-deploy"
+      ]
+    },
+    {
+      "id": "M12",
+      "slug": "12-performance",
+      "phase": "Phase 5",
+      "source_timeline": "Weeks 37-41",
+      "theme": "Performance",
+      "objective": "Measure baseline latency, eliminate N+1 queries, evaluate one index and one cache policy, and explain benchmark variance honestly.",
+      "prerequisites": [
+        "M11"
+      ],
+      "estimated_effort": "6–10 hours/week",
+      "week_ids": [
+        "W38",
+        "W39",
+        "W40",
+        "W41"
+      ],
+      "weeks": [
+        {
+          "id": "W38",
+          "milestone_id": "M12",
+          "assignment": "Measure the slowest list endpoint",
+          "evidence": "Baseline dataset, command, environment and response distribution",
+          "task_id": "w38-measure-the-slowest-list-end"
+        },
+        {
+          "id": "W39",
+          "milestone_id": "M12",
+          "assignment": "Remove an N+1 query",
+          "evidence": "Query counts at two different page sizes",
+          "task_id": "w39-remove-an-n-1-query"
+        },
+        {
+          "id": "W40",
+          "milestone_id": "M12",
+          "assignment": "Evaluate one database index and one cache policy",
+          "evidence": "An invalidation test and read versus write cost comparison",
+          "task_id": "w40-evaluate-one-database-index"
+        },
+        {
+          "id": "W41",
+          "milestone_id": "M12",
+          "assignment": "Rerun the benchmark and explain variance",
+          "evidence": "Before and after table including any regressions",
+          "task_id": "w41-rerun-the-benchmark-and-expl"
+        }
+      ],
+      "project_ids": [
+        "project-performance-optimisation-case-study"
+      ]
+    },
+    {
+      "id": "M13",
+      "slug": "13-system-design-and-depth",
+      "phase": "Phase 6",
+      "source_timeline": "Weeks 41-45",
+      "theme": "System design and depth",
+      "objective": "Estimate single-service capacity, design for 10x load, map dependency failures, and write an ADR with explicit cost assumptions.",
+      "prerequisites": [
+        "M12"
+      ],
+      "estimated_effort": "6–10 hours/week",
+      "week_ids": [
+        "W42",
+        "W43",
+        "W44",
+        "W45"
+      ],
+      "weeks": [
+        {
+          "id": "W42",
+          "milestone_id": "M13",
+          "assignment": "Draw the single-service architecture and estimate capacity",
+          "evidence": "Request rate assumptions, bottleneck and uncertainty",
+          "task_id": "w42-draw-the-single-service-arch"
+        },
+        {
+          "id": "W43",
+          "milestone_id": "M13",
+          "assignment": "Design for ten times the load",
+          "evidence": "A scaling decision tied to an observed or stated limit",
+          "task_id": "w43-design-for-ten-times-the-loa"
+        },
+        {
+          "id": "W44",
+          "milestone_id": "M13",
+          "assignment": "Compare failure handling and consistency choices",
+          "evidence": "A failure matrix covering database, worker and cache outages",
+          "task_id": "w44-compare-failure-handling-and"
+        },
+        {
+          "id": "W45",
+          "milestone_id": "M13",
+          "assignment": "Write an architecture decision record and a cost model",
+          "evidence": "One chosen approach, two alternatives and explicit cost assumptions",
+          "task_id": "w45-write-an-architecture-decisi"
+        }
+      ],
+      "project_ids": [
+        "project-multi-tenant-saas-starter",
+        "project-zero-downtime-migration-on-a-large-table"
+      ]
+    },
+    {
+      "id": "M14",
+      "slug": "14-portfolio-and-applying",
+      "phase": "Phase 6",
+      "source_timeline": "Weeks 45-52",
+      "theme": "Portfolio and applying",
+      "objective": "Ship three verifiable portfolio artifacts, publish honest technical writing, practice timed interviews, and close remaining gaps.",
+      "prerequisites": [
+        "M13"
+      ],
+      "estimated_effort": "6–10 hours/week",
+      "week_ids": [
+        "W46",
+        "W47",
+        "W48",
+        "W49",
+        "W50",
+        "W51",
+        "W52"
+      ],
+      "weeks": [
+        {
+          "id": "W46",
+          "milestone_id": "M14",
+          "assignment": "Select three portfolio artifacts and remove stale setup steps",
+          "evidence": "Clean setup checks for each artifact",
+          "task_id": "w46-select-three-portfolio-artif"
+        },
+        {
+          "id": "W47",
+          "milestone_id": "M14",
+          "assignment": "Draft a technical post on duplicate reservations",
+          "evidence": "Reproducible example and a test readers can run",
+          "task_id": "w47-draft-a-technical-post-on-du"
+        },
+        {
+          "id": "W48",
+          "milestone_id": "M14",
+          "assignment": "Draft a framework comparison article",
+          "evidence": "Side-by-side files and measured or qualified claims",
+          "task_id": "w48-draft-a-framework-comparison"
+        },
+        {
+          "id": "W49",
+          "milestone_id": "M14",
+          "assignment": "Prepare a small upstream contribution locally",
+          "evidence": "A focused diff and a draft PR description without submitting it",
+          "task_id": "w49-prepare-a-small-upstream-con"
+        },
+        {
+          "id": "W50",
+          "milestone_id": "M14",
+          "assignment": "Practice a coding interview and a system design interview",
+          "evidence": "Timed answers, rubric scores and two gaps",
+          "task_id": "w50-practice-a-coding-interview"
+        },
+        {
+          "id": "W51",
+          "milestone_id": "M14",
+          "assignment": "Rehearse a 15-minute portfolio explanation",
+          "evidence": "A demo outline with fallback screenshots or a tested transcript",
+          "task_id": "w51-rehearse-a-15-minute-portfol"
+        },
+        {
+          "id": "W52",
+          "milestone_id": "M14",
+          "assignment": "Repeat the entry diagnostic and plan further practice",
+          "evidence": "Evidence links for three projects and an optional application tracker",
+          "task_id": "w52-repeat-the-entry-diagnostic"
+        }
+      ],
+      "project_ids": [
+        "project-open-source-contribution-to-a-python-project",
+        "project-clone-of-a-product-you-actually-use"
+      ]
+    }
+  ],
+  "weeks": [
+    {
+      "id": "W01",
+      "milestone_id": "M01",
+      "assignment": "Run the duplicate checker and trace the first four rows",
+      "evidence": "A passing clean run and an explanation of the duplicate exit code",
+      "task_id": "w01-run-the-duplicate-checker-an"
+    },
+    {
+      "id": "W02",
+      "milestone_id": "M01",
+      "assignment": "Build a file organizer with a dry run",
+      "evidence": "A temporary directory test showing collisions leave originals intact",
+      "task_id": "w02-build-a-file-organizer-with"
+    },
+    {
+      "id": "W03",
+      "milestone_id": "M01",
+      "assignment": "Create a local HTTP client for a fixture server",
+      "evidence": "Successful JSON parsing and a handled timeout",
+      "task_id": "w03-create-a-local-http-client-f"
+    },
+    {
+      "id": "W04",
+      "milestone_id": "M01",
+      "assignment": "Turn the checker into a CSV report generator",
+      "evidence": "Three repeatable CLI demos with sample files",
+      "task_id": "w04-turn-the-checker-into-a-csv"
+    },
+    {
+      "id": "W05",
+      "milestone_id": "M02",
+      "assignment": "Trace DNS, HTTP and JSON using a local endpoint and a diagram",
+      "evidence": "Annotated request, response and explanation of where DNS is bypassed on localhost",
+      "task_id": "w05-trace-dns-http-and-json-usin"
+    },
+    {
+      "id": "W06",
+      "milestone_id": "M02",
+      "assignment": "Practice branches, diffs, reviews and documentation",
+      "evidence": "A clean local change series with meaningful history, no artificial commit quota",
+      "task_id": "w06-practice-branches-diffs-revi"
+    },
+    {
+      "id": "W07",
+      "milestone_id": "M03",
+      "assignment": "Package one CLI with a console entry point and type annotations",
+      "evidence": "Install and run from a new virtual environment",
+      "task_id": "w07-package-one-cli-with-a-conso"
+    },
+    {
+      "id": "W08",
+      "milestone_id": "M03",
+      "assignment": "Add fixtures, parametrization, generators and context managers",
+      "evidence": "Test output including an exception that still closes the file",
+      "task_id": "w08-add-fixtures-parametrization"
+    },
+    {
+      "id": "W09",
+      "milestone_id": "M03",
+      "assignment": "Add local lint, type and test commands with a CI workflow",
+      "evidence": "A reproducible local run and workflow validation",
+      "task_id": "w09-add-local-lint-type-and-test"
+    },
+    {
+      "id": "W10",
+      "milestone_id": "M04",
+      "assignment": "Model rooms, slots, users and bookings",
+      "evidence": "Entity diagram with keys and invalid cases",
+      "task_id": "w10-model-rooms-slots-users-and"
+    },
+    {
+      "id": "W11",
+      "milestone_id": "M04",
+      "assignment": "Write 30 SQL exercises with seed data",
+      "evidence": "Ten filters and joins, ten aggregates, five window queries and five transaction or constraint exercises",
+      "task_id": "w11-write-30-sql-exercises-with"
+    },
+    {
+      "id": "W12",
+      "milestone_id": "M04",
+      "assignment": "Inspect plans before and after one index",
+      "evidence": "Two saved plans and a reason for retaining or dropping the index",
+      "task_id": "w12-inspect-plans-before-and-aft"
+    },
+    {
+      "id": "W13",
+      "milestone_id": "M05",
+      "assignment": "Create a Django project and configure development settings",
+      "evidence": "A passing application check and a rendered home page",
+      "task_id": "w13-create-a-django-project-and"
+    },
+    {
+      "id": "W14",
+      "milestone_id": "M05",
+      "assignment": "Implement models, migrations and seed commands",
+      "evidence": "A blank database populated twice with stable counts",
+      "task_id": "w14-implement-models-migrations"
+    },
+    {
+      "id": "W15",
+      "milestone_id": "M05",
+      "assignment": "Create forms, views and server-rendered CRUD",
+      "evidence": "Happy path plus an invalid form that preserves entered values",
+      "task_id": "w15-create-forms-views-and-serve"
+    },
+    {
+      "id": "W16",
+      "milestone_id": "M05",
+      "assignment": "Add login, ownership checks and admin search",
+      "evidence": "Tests proving a second user cannot edit the first user's data",
+      "task_id": "w16-add-login-ownership-checks-a"
+    },
+    {
+      "id": "W17",
+      "milestone_id": "M05",
+      "assignment": "Finish the server-rendered booking flow",
+      "evidence": "A walkthrough from sign-in to cancellation and a permission test",
+      "task_id": "w17-finish-the-server-rendered-b"
+    },
+    {
+      "id": "W18",
+      "milestone_id": "M06",
+      "assignment": "Expose serializers and list endpoints in DRF",
+      "evidence": "Example responses matching the agreed schema",
+      "task_id": "w18-expose-serializers-and-list"
+    },
+    {
+      "id": "W19",
+      "milestone_id": "M06",
+      "assignment": "Implement authenticated booking and cancellation",
+      "evidence": "Tests for success, conflict and denied access",
+      "task_id": "w19-implement-authenticated-book"
+    },
+    {
+      "id": "W20",
+      "milestone_id": "M06",
+      "assignment": "Write OpenAPI examples and reusable contract tests",
+      "evidence": "A client can complete the flow using the documented contract",
+      "task_id": "w20-write-openapi-examples-and-r"
+    },
+    {
+      "id": "W21",
+      "milestone_id": "M07",
+      "assignment": "Build the equivalent FastAPI routes",
+      "evidence": "Matching success responses against its own seeded database",
+      "task_id": "w21-build-the-equivalent-fastapi"
+    },
+    {
+      "id": "W22",
+      "milestone_id": "M07",
+      "assignment": "Add request validation, dependency injection and transaction handling",
+      "evidence": "Failure responses match the shared error format",
+      "task_id": "w22-add-request-validation-depen"
+    },
+    {
+      "id": "W23",
+      "milestone_id": "M07",
+      "assignment": "Compare both backends on the same workload",
+      "evidence": "A reproducible script with honest results or an explicit unmeasured status",
+      "task_id": "w23-compare-both-backends-on-the"
+    },
+    {
+      "id": "W24",
+      "milestone_id": "M08",
+      "assignment": "Build a semantic form and keyboard-accessible slot list",
+      "evidence": "A complete keyboard-only reservation flow",
+      "task_id": "w24-build-a-semantic-form-and-ke"
+    },
+    {
+      "id": "W25",
+      "milestone_id": "M08",
+      "assignment": "Handle asynchronous loading, errors and backend changes",
+      "evidence": "A delayed response cannot overwrite the new backend's data",
+      "task_id": "w25-handle-asynchronous-loading"
+    },
+    {
+      "id": "W26",
+      "milestone_id": "M08",
+      "assignment": "Finish the responsive UI and compare optional React or HTMX approaches",
+      "evidence": "Mobile and desktop checks covering empty and conflict states",
+      "task_id": "w26-finish-the-responsive-ui-and"
+    },
+    {
+      "id": "W27",
+      "milestone_id": "M09",
+      "assignment": "Move a confirmation task to a worker",
+      "evidence": "A committed booking triggers one local notification",
+      "task_id": "w27-move-a-confirmation-task-to"
+    },
+    {
+      "id": "W28",
+      "milestone_id": "M09",
+      "assignment": "Make repeated jobs safe and add retry limits",
+      "evidence": "Replaying an event produces one observable result",
+      "task_id": "w28-make-repeated-jobs-safe-and"
+    },
+    {
+      "id": "W29",
+      "milestone_id": "M09",
+      "assignment": "Create a scheduled occupancy report",
+      "evidence": "A fixed time window gives reproducible totals",
+      "task_id": "w29-create-a-scheduled-occupancy"
+    },
+    {
+      "id": "W30",
+      "milestone_id": "M09",
+      "assignment": "Add a live update or polling fallback",
+      "evidence": "Two tabs converge after a reservation and a reconnect",
+      "task_id": "w30-add-a-live-update-or-polling"
+    },
+    {
+      "id": "W31",
+      "milestone_id": "M10",
+      "assignment": "Review data boundaries, sessions, CSRF and input handling",
+      "evidence": "A data-flow diagram with a named safeguard per boundary",
+      "task_id": "w31-review-data-boundaries-sessi"
+    },
+    {
+      "id": "W32",
+      "milestone_id": "M10",
+      "assignment": "Test authorization and unhappy paths",
+      "evidence": "Focused negative tests and a rationale for omitted cases",
+      "task_id": "w32-test-authorization-and-unhap"
+    },
+    {
+      "id": "W33",
+      "milestone_id": "M10",
+      "assignment": "Audit environment configuration and deployment settings",
+      "evidence": "Redacted checklist with fixes and remaining risks",
+      "task_id": "w33-audit-environment-configurat"
+    },
+    {
+      "id": "W34",
+      "milestone_id": "M11",
+      "assignment": "Containerize application processes and configure readiness",
+      "evidence": "Local startup from an empty project-specific volume",
+      "task_id": "w34-containerize-application-pro"
+    },
+    {
+      "id": "W35",
+      "milestone_id": "M11",
+      "assignment": "Add a reverse proxy and static file strategy",
+      "evidence": "Successful asset loads and service routing",
+      "task_id": "w35-add-a-reverse-proxy-and-stat"
+    },
+    {
+      "id": "W36",
+      "milestone_id": "M11",
+      "assignment": "Prepare a deployment workflow and a rollback rehearsal",
+      "evidence": "A local dry run and documented approval steps",
+      "task_id": "w36-prepare-a-deployment-workflo"
+    },
+    {
+      "id": "W37",
+      "milestone_id": "M11",
+      "assignment": "Instrument health, errors and latency",
+      "evidence": "A controlled local failure produces a useful sanitized log",
+      "task_id": "w37-instrument-health-errors-and"
+    },
+    {
+      "id": "W38",
+      "milestone_id": "M12",
+      "assignment": "Measure the slowest list endpoint",
+      "evidence": "Baseline dataset, command, environment and response distribution",
+      "task_id": "w38-measure-the-slowest-list-end"
+    },
+    {
+      "id": "W39",
+      "milestone_id": "M12",
+      "assignment": "Remove an N+1 query",
+      "evidence": "Query counts at two different page sizes",
+      "task_id": "w39-remove-an-n-1-query"
+    },
+    {
+      "id": "W40",
+      "milestone_id": "M12",
+      "assignment": "Evaluate one database index and one cache policy",
+      "evidence": "An invalidation test and read versus write cost comparison",
+      "task_id": "w40-evaluate-one-database-index"
+    },
+    {
+      "id": "W41",
+      "milestone_id": "M12",
+      "assignment": "Rerun the benchmark and explain variance",
+      "evidence": "Before and after table including any regressions",
+      "task_id": "w41-rerun-the-benchmark-and-expl"
+    },
+    {
+      "id": "W42",
+      "milestone_id": "M13",
+      "assignment": "Draw the single-service architecture and estimate capacity",
+      "evidence": "Request rate assumptions, bottleneck and uncertainty",
+      "task_id": "w42-draw-the-single-service-arch"
+    },
+    {
+      "id": "W43",
+      "milestone_id": "M13",
+      "assignment": "Design for ten times the load",
+      "evidence": "A scaling decision tied to an observed or stated limit",
+      "task_id": "w43-design-for-ten-times-the-loa"
+    },
+    {
+      "id": "W44",
+      "milestone_id": "M13",
+      "assignment": "Compare failure handling and consistency choices",
+      "evidence": "A failure matrix covering database, worker and cache outages",
+      "task_id": "w44-compare-failure-handling-and"
+    },
+    {
+      "id": "W45",
+      "milestone_id": "M13",
+      "assignment": "Write an architecture decision record and a cost model",
+      "evidence": "One chosen approach, two alternatives and explicit cost assumptions",
+      "task_id": "w45-write-an-architecture-decisi"
+    },
+    {
+      "id": "W46",
+      "milestone_id": "M14",
+      "assignment": "Select three portfolio artifacts and remove stale setup steps",
+      "evidence": "Clean setup checks for each artifact",
+      "task_id": "w46-select-three-portfolio-artif"
+    },
+    {
+      "id": "W47",
+      "milestone_id": "M14",
+      "assignment": "Draft a technical post on duplicate reservations",
+      "evidence": "Reproducible example and a test readers can run",
+      "task_id": "w47-draft-a-technical-post-on-du"
+    },
+    {
+      "id": "W48",
+      "milestone_id": "M14",
+      "assignment": "Draft a framework comparison article",
+      "evidence": "Side-by-side files and measured or qualified claims",
+      "task_id": "w48-draft-a-framework-comparison"
+    },
+    {
+      "id": "W49",
+      "milestone_id": "M14",
+      "assignment": "Prepare a small upstream contribution locally",
+      "evidence": "A focused diff and a draft PR description without submitting it",
+      "task_id": "w49-prepare-a-small-upstream-con"
+    },
+    {
+      "id": "W50",
+      "milestone_id": "M14",
+      "assignment": "Practice a coding interview and a system design interview",
+      "evidence": "Timed answers, rubric scores and two gaps",
+      "task_id": "w50-practice-a-coding-interview"
+    },
+    {
+      "id": "W51",
+      "milestone_id": "M14",
+      "assignment": "Rehearse a 15-minute portfolio explanation",
+      "evidence": "A demo outline with fallback screenshots or a tested transcript",
+      "task_id": "w51-rehearse-a-15-minute-portfol"
+    },
+    {
+      "id": "W52",
+      "milestone_id": "M14",
+      "assignment": "Repeat the entry diagnostic and plan further practice",
+      "evidence": "Evidence links for three projects and an optional application tracker",
+      "task_id": "w52-repeat-the-entry-diagnostic"
+    }
+  ],
+  "accelerated_12_week": [
+    {
+      "week": "Week 01",
+      "maps_to": [
+        "W01",
+        "W07",
+        "W08",
+        "W09"
+      ],
+      "focus": "Convert the duplicate checker into a typed, tested package."
+    },
+    {
+      "week": "Week 02",
+      "maps_to": [
+        "W10",
+        "W11",
+        "W12"
+      ],
+      "focus": "Model reservations and prove the partial unique constraint in SQL."
+    },
+    {
+      "week": "Week 03",
+      "maps_to": [
+        "W13",
+        "W14",
+        "W15",
+        "W16",
+        "W17"
+      ],
+      "focus": "Implement one authenticated Django booking workflow."
+    },
+    {
+      "week": "Week 04",
+      "maps_to": [
+        "W18",
+        "W19",
+        "W20"
+      ],
+      "focus": "Freeze the shared API contract and run DRF black-box tests."
+    },
+    {
+      "week": "Week 05",
+      "maps_to": [
+        "W21",
+        "W22",
+        "W23"
+      ],
+      "focus": "Port the workflow to FastAPI and document behavioral differences."
+    },
+    {
+      "week": "Week 06",
+      "maps_to": [
+        "W24",
+        "W25",
+        "W26"
+      ],
+      "focus": "Build the accessible browser UI covering loading, conflict, and recovery states."
+    },
+    {
+      "week": "Week 07",
+      "maps_to": [
+        "W27",
+        "W28",
+        "W29",
+        "W30"
+      ],
+      "focus": "Prove replay safety for a background confirmation task."
+    },
+    {
+      "week": "Week 08",
+      "maps_to": [
+        "W31",
+        "W32",
+        "W33"
+      ],
+      "focus": "Review authorization boundaries and production-style settings."
+    },
+    {
+      "week": "Week 09",
+      "maps_to": [
+        "W34",
+        "W35",
+        "W36",
+        "W37"
+      ],
+      "focus": "Run isolated containers and rehearse a local rollback."
+    },
+    {
+      "week": "Week 10",
+      "maps_to": [
+        "W38",
+        "W39",
+        "W40",
+        "W41"
+      ],
+      "focus": "Measure baseline latency and eliminate an N+1 query."
+    },
+    {
+      "week": "Week 11",
+      "maps_to": [
+        "W42",
+        "W43",
+        "W44",
+        "W45"
+      ],
+      "focus": "Defend one scaling decision and explicit cost model in an ADR."
+    },
+    {
+      "week": "Week 12",
+      "maps_to": [
+        "W46",
+        "W47",
+        "W48",
+        "W49",
+        "W50",
+        "W51",
+        "W52"
+      ],
+      "focus": "Polish one flagship project and run a timed mock interview."
+    }
+  ],
+  "interview_sprint_14_day": [
+    {
+      "day": "Day 01",
+      "topic": "Mutability, references and functions",
+      "exercise": "Repair a shared mutable default argument and prove isolation with a regression test."
+    },
+    {
+      "day": "Day 02",
+      "topic": "Iterators, context managers and concurrency",
+      "exercise": "Stream a large CSV fixture with a generator and verify cleanup on exception."
+    },
+    {
+      "day": "Day 03",
+      "topic": "Request lifecycle and middleware",
+      "exercise": "Diagram one failing request showing where middleware short-circuits and what cleanup runs."
+    },
+    {
+      "day": "Day 04",
+      "topic": "ORM evaluation and joins",
+      "exercise": "Eliminate repeated queries on slot listing and assert bounded query counts at two page sizes."
+    },
+    {
+      "day": "Day 05",
+      "topic": "Serializers and object permissions",
+      "exercise": "Prove list queryset isolation independently of object-level permission checks."
+    },
+    {
+      "day": "Day 06",
+      "topic": "Async execution and dependencies",
+      "exercise": "Override a blocking dependency in a FastAPI test and verify teardown restores defaults."
+    },
+    {
+      "day": "Day 07",
+      "topic": "Relational modeling",
+      "exercise": "Explain the partial unique index for active reservations and how cancellation releases the slot."
+    },
+    {
+      "day": "Day 08",
+      "topic": "Indexes and pagination",
+      "exercise": "Implement deterministic keyset pagination when multiple bookings share the same timestamp."
+    },
+    {
+      "day": "Day 09",
+      "topic": "Browser behavior",
+      "exercise": "Trace an authenticated fetch request, CORS preflight, and 409 conflict UI recovery."
+    },
+    {
+      "day": "Day 10",
+      "topic": "Job delivery",
+      "exercise": "Handle a duplicate confirmation event after worker failure using a stable event ID."
+    },
+    {
+      "day": "Day 11",
+      "topic": "Defensive configuration",
+      "exercise": "Audit a synthetic production config for DEBUG, cookies, CORS, and redacted secret errors."
+    },
+    {
+      "day": "Day 12",
+      "topic": "Operations",
+      "exercise": "Rehearse an expand-and-contract migration rollback without breaking older readers."
+    },
+    {
+      "day": "Day 13",
+      "topic": "System design",
+      "exercise": "Defend a reservation surge architecture naming the source of truth and bottleneck."
+    },
+    {
+      "day": "Day 14",
+      "topic": "Mixed mock",
+      "exercise": "Repeat your three weakest answers without notes and record concrete next exercises."
+    }
+  ]
+}

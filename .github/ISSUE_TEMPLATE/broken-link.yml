@@ -1,0 +1,18 @@
+name: Broken or Changed Link
+description: Report a broken, redirected, or paywalled external resource link.
+labels: ["link-review"]
+body:
+  - type: input
+    id: resource_id
+    attributes:
+      label: Resource ID (from data/resources.json or data/companies.json)
+      placeholder: course-cs50p
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: What did you observe?
+      description: Include HTTP status or redirect target and the date checked.
+    validations:
+      required: true
