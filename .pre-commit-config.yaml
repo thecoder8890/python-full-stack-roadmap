@@ -1,0 +1,37 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-json
+      - id: check-toml
+      - id: check-merge-conflict
+      - id: check-added-large-files
+        args: ["--maxkb=500"]
+      - id: debug-statements
+      - id: detect-private-key
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.8
+    hooks:
+      - id: ruff-check
+        args: ["--fix"]
+      - id: ruff-format
+
+  - repo: local
+    hooks:
+      - id: validate-data
+        name: Validate data/*.json
+        entry: python3 scripts/validate_data.py
+        language: system
+        pass_filenames: false
+        files: ^data/.*\.json$
+
+      - id: check-docs-drift
+        name: Check generated docs drift
+        entry: python3 scripts/generate_docs.py --check
+        language: system
+        pass_filenames: false
+        files: ^(data/|scripts/generate_docs\.py)

@@ -11,15 +11,15 @@ Organized by problem solved. Prefer the Python standard library until a dependen
 
 | Title | Provider | Level | Cost | Review | Milestones | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Celery Documentation](https://docs.celeryq.dev/) | Celery | intermediate | free | unchecked | M09 | Task queues, retries, scheduling and monitoring. |
-| [FastAPI Documentation](https://fastapi.tiangolo.com/) | Sebastian Ramirez | beginner | free | unchecked | M07, M09 | The tutorial is the best part of the project. Work through all of it. |
+| [Celery Documentation](https://docs.celeryq.dev/) | Celery | intermediate | free | reviewed | M09 | Official Celery docs for distributed task queues, workers, and retry policies. |
+| [FastAPI Documentation](https://fastapi.tiangolo.com/) | Sebastian Ramirez | beginner | free | reviewed | M07, M09 | Type-hinted async API tutorial using Pydantic validation, Depends, and OpenAPI. |
 | [Flask Documentation](https://flask.palletsprojects.com/) | Pallets | beginner | free | unchecked | M07, M11 | Quickstart, patterns and deployment guidance. |
 | [Alembic Documentation](https://alembic.sqlalchemy.org/) | SQLAlchemy | intermediate | free | unchecked | M04 | Listed under Free Courses (Migrations). |
 | [Django Channels Documentation](https://channels.readthedocs.io/) | Django | advanced | free | unchecked | M05, M09 | Listed under Free Courses (Real-time). |
-| [Django REST Framework Documentation](https://www.django-rest-framework.org/) | Encode | intermediate | free | unchecked | M05, M06, M10 | Listed under Free Courses (DRF). |
+| [Django REST Framework Documentation](https://www.django-rest-framework.org/) | Encode | intermediate | free | reviewed | M05, M06, M10 | Canonical DRF docs with browsable API, serializers, viewsets, and permissions. |
 | [Jinja2 Documentation](https://jinja.palletsprojects.com/) | Pallets | intermediate | free | unchecked | M05, M07 | Listed under Free Courses (Templating). |
 | [Pydantic Documentation](https://docs.pydantic.dev/) | Pydantic | intermediate | free | unchecked | M01 | Listed under Free Courses (Validation). |
-| [pytest Documentation](https://docs.pytest.org/) | pytest | intermediate | free | unchecked | M01, M03 | Listed under Free Courses (Testing). |
+| [pytest Documentation](https://docs.pytest.org/) | pytest | intermediate | free | reviewed | M01, M03 | Official guide to fixtures, plain asserts, parametrization, and plugin ecosystem. |
 | [Ruff and modern Python tooling docs](https://docs.astral.sh/ruff/) | Astral | intermediate | free | unchecked | M01, M05 | Listed under Free Courses (Tooling). |
 | [uv Documentation](https://docs.astral.sh/uv/) | Astral | intermediate | free | unchecked | M01 | Listed under Free Courses (Tooling). |
 | [Uvicorn Documentation](https://www.uvicorn.org/) | Encode | intermediate | free | unchecked | M01, M07, M11 | Listed under Free Courses (Deployment). |
@@ -30,7 +30,7 @@ Organized by problem solved. Prefer the Python standard library until a dependen
 | [Black](https://black.readthedocs.io/) | Code quality | unknown | free | unchecked | M05 | Opinionated code formatter |
 | [Bootstrap](https://getbootstrap.com/) | Styling | unknown | free | unchecked | M08 | Component-based CSS framework |
 | [Caddy](https://caddyserver.com/) | Reverse proxy | unknown | free | unchecked | M01 | Reverse proxy with automatic HTTPS |
-| [Celery Beat](https://docs.celeryq.dev/en/stable/userguide/periodic-tasks.html) | Scheduling | unknown | free | unchecked | M09 | Periodic task scheduler for Celery |
+| [Celery Beat](https://docs.celeryq.dev/en/stable/userguide/periodic-tasks.html) | Scheduling | unknown | free | reviewed | M09 | Official Celery docs for distributed task queues, workers, and retry policies. |
 | [Cloudflare](https://www.cloudflare.com/) | Edge | unknown | free_tier | unchecked | M01 | CDN, DNS, TLS and WAF |
 | [Coverage.py](https://coverage.readthedocs.io/) | Testing | unknown | free | unchecked | M03 | Test coverage measurement |
 | [DigitalOcean App Platform](https://www.digitalocean.com/products/app-platform) | Hosting | unknown | paid | unchecked | M05 | Managed app hosting on a simple cloud |
@@ -40,13 +40,13 @@ Organized by problem solved. Prefer the Python standard library until a dependen
 | [django-debug-toolbar](https://django-debug-toolbar.readthedocs.io/) | Profiling | unknown | free | unchecked | M05 | Query and performance inspection in the browser |
 | [django-environ](https://django-environ.readthedocs.io/) | Config | unknown | free | unchecked | M05 | Environment variable configuration for Django |
 | [Django Ninja](https://django-ninja.dev/) | API framework | unknown | free | unchecked | M05, M07 | FastAPI-style APIs on top of Django |
-| [Django ORM](https://docs.djangoproject.com/en/stable/topics/db/) | ORM | unknown | free | unchecked | M05 | Django's built-in object-relational mapper |
+| [Django ORM](https://docs.djangoproject.com/en/stable/topics/db/) | ORM | unknown | free | reviewed | M05 | Official Django walkthrough building models, ORM queries, views, forms, and admin. |
 | [Django Q2 / RQ / Dramatiq](https://python-rq.org/) | Background jobs | unknown | free | unchecked | M05, M09 | Lighter task queue alternatives |
 | [django-ratelimit / slowapi](https://slowapi.readthedocs.io/) | Security | unknown | free | unchecked | M05, M07, M10 | Rate limiting for Django and FastAPI |
 | [django-storages](https://django-storages.readthedocs.io/) | Storage | unknown | free | unchecked | M05 | Object storage backends for Django |
-| [Django Templates](https://docs.djangoproject.com/en/stable/topics/templates/) | Templating | unknown | free | unchecked | M05 | Django's built-in template language |
+| [Django Templates](https://docs.djangoproject.com/en/stable/topics/templates/) | Templating | unknown | free | reviewed | M05 | Official Django walkthrough building models, ORM queries, views, forms, and admin. |
 | [Docker](https://www.docker.com/) | Containers | unknown | free_tier | unchecked | M04, M09, M11 | Containerise app, database and worker together |
-| [Docker Compose](https://docs.docker.com/compose/) | Containers | unknown | free | unchecked | M11 | Multi-container local environments |
+| [Docker Compose](https://docs.docker.com/compose/) | Containers | unknown | free | reviewed | M11 | Official beginner path for containers, images, volumes, and Docker Compose. |
 | [factory_boy](https://factoryboy.readthedocs.io/) | Testing | unknown | free | unchecked | M03 | Test data factories |
 | [Fly.io](https://fly.io/) | Hosting | unknown | free_tier | unchecked | M11 | Run containers close to users globally |
 | [GitHub Actions](https://github.com/features/actions) | CI/CD | unknown | free_tier | unchecked | M11 | Workflow automation integrated with GitHub |

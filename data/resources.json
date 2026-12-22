@@ -120,9 +120,9 @@
       ],
       "level": "intermediate",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "format": "Docs",
-      "reason": "Task queues, retries, scheduling and monitoring.",
+      "reason": "Official Celery docs for distributed task queues, workers, and retry policies.",
       "milestones": [
         "M09"
       ],
@@ -144,8 +144,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "book-doc-designing-data-intensive-applications",
@@ -239,9 +239,9 @@
       ],
       "level": "beginner",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "format": "Docs",
-      "reason": "Among the best documentation in open source. Read the topic guides.",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "milestones": [
         "M05"
       ],
@@ -256,8 +256,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "book-doc-django-for-apis",
@@ -429,9 +429,9 @@
       ],
       "level": "beginner",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "format": "Docs",
-      "reason": "The tutorial is the best part of the project. Work through all of it.",
+      "reason": "Type-hinted async API tutorial using Pydantic validation, Depends, and OpenAPI.",
       "milestones": [
         "M07",
         "M09"
@@ -454,8 +454,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "book-doc-flask-documentation",
@@ -762,9 +762,9 @@
       ],
       "level": "intermediate",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "format": "Docs",
-      "reason": "Well written; the performance chapters repay study.",
+      "reason": "Official PostgreSQL SQL tutorial; pair with SQLBolt for browser drills.",
       "milestones": [
         "M04",
         "M05"
@@ -780,8 +780,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "book-doc-pragmatic-engineer",
@@ -2446,7 +2446,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Book + video",
-      "reason": "Listed under Free Courses (Python).",
+      "reason": "Hands-on automation projects free online (3rd ed.); print/video editions paid.",
       "milestones": [
         "M01"
       ],
@@ -2468,8 +2468,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-bootstrap-documentation",
@@ -2521,7 +2521,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Docs",
-      "reason": "Listed under Free Courses (Background jobs).",
+      "reason": "Official Celery docs for distributed task queues, workers, and retry policies.",
       "milestones": [
         "M09"
       ],
@@ -2536,8 +2536,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-classy-class-based-views",
@@ -2697,9 +2697,9 @@
       ],
       "level": "beginner",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "free",
       "format": "Video + problem sets",
-      "reason": "Listed under Free Courses (Python).",
+      "reason": "Structured Harvard intro with graded problem sets; free CS50 cert or paid edX.",
       "milestones": [
         "M01"
       ],
@@ -2714,8 +2714,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-django-channels-documentation",
@@ -2778,7 +2778,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Docs",
-      "reason": "Listed under Free Courses (Django).",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "milestones": [
         "M05",
         "M11"
@@ -2794,8 +2794,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-django-documentation-topic-guides",
@@ -2813,7 +2813,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Docs",
-      "reason": "Listed under Free Courses (Django).",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "milestones": [
         "M05"
       ],
@@ -2828,8 +2828,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-django-for-beginners-sample-chapters",
@@ -2935,7 +2935,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Official tutorial",
-      "reason": "Listed under Free Courses (Django).",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "milestones": [
         "M05"
       ],
@@ -2950,8 +2950,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-django-rest-framework-documentation",
@@ -2973,7 +2973,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Docs",
-      "reason": "Listed under Free Courses (DRF).",
+      "reason": "Canonical DRF docs with browsable API, serializers, viewsets, and permissions.",
       "milestones": [
         "M05",
         "M06",
@@ -3004,8 +3004,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-django-rest-framework-tutorial",
@@ -3024,7 +3024,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Official tutorial",
-      "reason": "Listed under Free Courses (DRF).",
+      "reason": "Canonical DRF docs with browsable API, serializers, viewsets, and permissions.",
       "milestones": [
         "M05",
         "M06"
@@ -3040,8 +3040,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-django-security-documentation",
@@ -3060,7 +3060,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Docs",
-      "reason": "Listed under Free Courses (Security).",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "milestones": [
         "M05",
         "M10"
@@ -3076,8 +3076,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-docker-get-started",
@@ -3095,7 +3095,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Docs + labs",
-      "reason": "Listed under Free Courses (Deployment).",
+      "reason": "Official beginner path for containers, images, volumes, and Docker Compose.",
       "milestones": [
         "M11"
       ],
@@ -3110,8 +3110,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-exercism-python-track",
@@ -3171,7 +3171,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Docs",
-      "reason": "Listed under Free Courses (FastAPI).",
+      "reason": "Type-hinted async API tutorial using Pydantic validation, Depends, and OpenAPI.",
       "milestones": [
         "M07"
       ],
@@ -3186,8 +3186,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-fastapi-full-stack-template",
@@ -3261,7 +3261,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Official tutorial",
-      "reason": "Listed under Free Courses (FastAPI).",
+      "reason": "Type-hinted async API tutorial using Pydantic validation, Depends, and OpenAPI.",
       "milestones": [
         "M07"
       ],
@@ -3276,8 +3276,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-flask-mega-tutorial",
@@ -3927,7 +3927,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Reference",
-      "reason": "Listed under Free Courses (Security).",
+      "reason": "Maintainer-curated security checklists for auth, SQLi, CSRF, and API hardening.",
       "milestones": [
         "M10"
       ],
@@ -3949,8 +3949,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-owasp-top-ten",
@@ -4078,7 +4078,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Online book",
-      "reason": "Listed under Free Courses (Git).",
+      "reason": "Complete CC-licensed Git reference covering branching, internals, and workflows.",
       "milestones": [
         "M01"
       ],
@@ -4093,8 +4093,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-pydantic-documentation",
@@ -4157,7 +4157,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Docs",
-      "reason": "Listed under Free Courses (Testing).",
+      "reason": "Official guide to fixtures, plain asserts, parametrization, and plugin ecosystem.",
       "milestones": [
         "M01",
         "M03"
@@ -4187,8 +4187,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-python-for-everybody",
@@ -4709,7 +4709,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Interactive lessons",
-      "reason": "Listed under Free Courses (SQL).",
+      "reason": "Interactive in-browser SQL filters, joins, and aggregates before installing Postgres.",
       "milestones": [
         "M04"
       ],
@@ -4731,8 +4731,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-system-design-primer",
@@ -4829,7 +4829,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Docs",
-      "reason": "Listed under Free Courses (Testing).",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "milestones": [
         "M03",
         "M05"
@@ -4845,8 +4845,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-the-missing-semester-of-your-cs-education",
@@ -4898,7 +4898,7 @@
       "cost": "free",
       "certificate": "none",
       "format": "Docs",
-      "reason": "Listed under Free Courses (Python).",
+      "reason": "Authoritative Python 3 tutorial and stdlib tour directly from core developers.",
       "milestones": [
         "M01"
       ],
@@ -4913,8 +4913,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "course-the-twelve-factor-app",
@@ -8855,9 +8855,9 @@
       ],
       "level": "unknown",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "format": "",
-      "reason": "Periodic task scheduler for Celery",
+      "reason": "Official Celery docs for distributed task queues, workers, and retry policies.",
       "milestones": [
         "M09"
       ],
@@ -8872,8 +8872,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "tool-cloudflare",
@@ -9201,9 +9201,9 @@
       ],
       "level": "unknown",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "format": "",
-      "reason": "Django's built-in object-relational mapper",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "milestones": [
         "M05"
       ],
@@ -9218,8 +9218,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "tool-django-q2-rq-dramatiq",
@@ -9343,9 +9343,9 @@
       ],
       "level": "unknown",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "format": "",
-      "reason": "Django's built-in template language",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "milestones": [
         "M05"
       ],
@@ -9360,8 +9360,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "tool-docker",
@@ -9415,9 +9415,9 @@
       ],
       "level": "unknown",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "format": "",
-      "reason": "Multi-container local environments",
+      "reason": "Official beginner path for containers, images, volumes, and Docker Compose.",
       "milestones": [
         "M11"
       ],
@@ -9432,8 +9432,8 @@
       ],
       "provider_owned": false,
       "core_sequence": true,
-      "review_status": "unchecked",
-      "checked_on": null
+      "review_status": "reviewed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "tool-factory-boy",

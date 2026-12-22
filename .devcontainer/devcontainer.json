@@ -1,0 +1,29 @@
+{
+  "name": "python-full-stack-roadmap",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "charliermarsh.ruff"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python3",
+        "editor.formatOnSave": true,
+        "[python]": {
+          "editor.defaultFormatter": "charliermarsh.ruff"
+        }
+      }
+    }
+  },
+  "forwardPorts": [8000, 8001, 8080, 8090],
+  "portsAttributes": {
+    "8000": { "label": "DRF Booking API", "onAutoForward": "notify" },
+    "8001": { "label": "FastAPI Booking API", "onAutoForward": "notify" },
+    "8080": { "label": "Booking Web UI", "onAutoForward": "openPreview" },
+    "8090": { "label": "Resource Finder (docs/)", "onAutoForward": "openPreview" }
+  },
+  "onCreateCommand": "python3 -m pip install --upgrade pip uv",
+  "postCreateCommand": "python3 scripts/validate_data.py && python3 examples/first-booking/check.py examples/first-booking/clean.csv",
+  "remoteUser": "vscode"
+}

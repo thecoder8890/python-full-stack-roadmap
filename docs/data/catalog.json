@@ -92,16 +92,16 @@
       ],
       "level": "intermediate",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "topics": [
         "async"
       ],
       "milestones": [
         "M09"
       ],
-      "reason": "Task queues, retries, scheduling and monitoring.",
+      "reason": "Official Celery docs for distributed task queues, workers, and retry policies.",
       "url": "https://docs.celeryq.dev/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -161,16 +161,16 @@
       ],
       "level": "beginner",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "topics": [
         "django"
       ],
       "milestones": [
         "M05"
       ],
-      "reason": "Among the best documentation in open source. Read the topic guides.",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "url": "https://docs.djangoproject.com/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -283,7 +283,7 @@
       ],
       "level": "beginner",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "topics": [
         "fastapi",
         "async"
@@ -292,9 +292,9 @@
         "M07",
         "M09"
       ],
-      "reason": "The tutorial is the best part of the project. Work through all of it.",
+      "reason": "Type-hinted async API tutorial using Pydantic validation, Depends, and OpenAPI.",
       "url": "https://fastapi.tiangolo.com/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -494,7 +494,7 @@
       ],
       "level": "intermediate",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "topics": [
         "django",
         "databases"
@@ -503,9 +503,9 @@
         "M04",
         "M05"
       ],
-      "reason": "Well written; the performance chapters repay study.",
+      "reason": "Official PostgreSQL SQL tutorial; pair with SQLBolt for browser drills.",
       "url": "https://www.postgresql.org/docs/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -1569,9 +1569,9 @@
       "milestones": [
         "M01"
       ],
-      "reason": "Listed under Free Courses (Python).",
+      "reason": "Hands-on automation projects free online (3rd ed.); print/video editions paid.",
       "url": "https://automatetheboringstuff.com/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -1613,9 +1613,9 @@
       "milestones": [
         "M09"
       ],
-      "reason": "Listed under Free Courses (Background jobs).",
+      "reason": "Official Celery docs for distributed task queues, workers, and retry policies.",
       "url": "https://docs.celeryq.dev/en/stable/getting-started/introduction.html",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -1724,16 +1724,16 @@
       ],
       "level": "beginner",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "free",
       "topics": [
         "python"
       ],
       "milestones": [
         "M01"
       ],
-      "reason": "Listed under Free Courses (Python).",
+      "reason": "Structured Harvard intro with graded problem sets; free CS50 cert or paid edX.",
       "url": "https://cs50.harvard.edu/python/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -1780,9 +1780,9 @@
         "M05",
         "M11"
       ],
-      "reason": "Listed under Free Courses (Django).",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "url": "https://docs.djangoproject.com/en/stable/howto/deployment/checklist/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -1802,9 +1802,9 @@
       "milestones": [
         "M05"
       ],
-      "reason": "Listed under Free Courses (Django).",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "url": "https://docs.djangoproject.com/en/stable/topics/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -1874,9 +1874,9 @@
       "milestones": [
         "M05"
       ],
-      "reason": "Listed under Free Courses (Django).",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "url": "https://docs.djangoproject.com/en/stable/intro/tutorial01/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -1902,9 +1902,9 @@
         "M06",
         "M10"
       ],
-      "reason": "Listed under Free Courses (DRF).",
+      "reason": "Canonical DRF docs with browsable API, serializers, viewsets, and permissions.",
       "url": "https://www.django-rest-framework.org/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -1926,9 +1926,9 @@
         "M05",
         "M06"
       ],
-      "reason": "Listed under Free Courses (DRF).",
+      "reason": "Canonical DRF docs with browsable API, serializers, viewsets, and permissions.",
       "url": "https://www.django-rest-framework.org/tutorial/quickstart/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -1950,9 +1950,9 @@
         "M05",
         "M10"
       ],
-      "reason": "Listed under Free Courses (Security).",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "url": "https://docs.djangoproject.com/en/stable/topics/security/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -1972,9 +1972,9 @@
       "milestones": [
         "M11"
       ],
-      "reason": "Listed under Free Courses (Deployment).",
+      "reason": "Official beginner path for containers, images, volumes, and Docker Compose.",
       "url": "https://docs.docker.com/get-started/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -2017,9 +2017,9 @@
       "milestones": [
         "M07"
       ],
-      "reason": "Listed under Free Courses (FastAPI).",
+      "reason": "Type-hinted async API tutorial using Pydantic validation, Depends, and OpenAPI.",
       "url": "https://fastapi.tiangolo.com/advanced/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -2069,9 +2069,9 @@
       "milestones": [
         "M07"
       ],
-      "reason": "Listed under Free Courses (FastAPI).",
+      "reason": "Type-hinted async API tutorial using Pydantic validation, Depends, and OpenAPI.",
       "url": "https://fastapi.tiangolo.com/tutorial/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -2477,9 +2477,9 @@
       "milestones": [
         "M10"
       ],
-      "reason": "Listed under Free Courses (Security).",
+      "reason": "Maintainer-curated security checklists for auth, SQLi, CSRF, and API hardening.",
       "url": "https://cheatsheetseries.owasp.org/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -2566,9 +2566,9 @@
       "milestones": [
         "M01"
       ],
-      "reason": "Listed under Free Courses (Git).",
+      "reason": "Complete CC-licensed Git reference covering branching, internals, and workflows.",
       "url": "https://git-scm.com/book/en/v2",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -2615,9 +2615,9 @@
         "M01",
         "M03"
       ],
-      "reason": "Listed under Free Courses (Testing).",
+      "reason": "Official guide to fixtures, plain asserts, parametrization, and plugin ecosystem.",
       "url": "https://docs.pytest.org/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -2958,9 +2958,9 @@
       "milestones": [
         "M04"
       ],
-      "reason": "Listed under Free Courses (SQL).",
+      "reason": "Interactive in-browser SQL filters, joins, and aggregates before installing Postgres.",
       "url": "https://sqlbolt.com/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -3029,9 +3029,9 @@
         "M03",
         "M05"
       ],
-      "reason": "Listed under Free Courses (Testing).",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "url": "https://docs.djangoproject.com/en/stable/topics/testing/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -3073,9 +3073,9 @@
       "milestones": [
         "M01"
       ],
-      "reason": "Listed under Free Courses (Python).",
+      "reason": "Authoritative Python 3 tutorial and stdlib tour directly from core developers.",
       "url": "https://docs.python.org/3/tutorial/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -5597,16 +5597,16 @@
       ],
       "level": "unknown",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "topics": [
         "async"
       ],
       "milestones": [
         "M09"
       ],
-      "reason": "Periodic task scheduler for Celery",
+      "reason": "Official Celery docs for distributed task queues, workers, and retry policies.",
       "url": "https://docs.celeryq.dev/en/stable/userguide/periodic-tasks.html",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -5823,16 +5823,16 @@
       ],
       "level": "unknown",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "topics": [
         "django"
       ],
       "milestones": [
         "M05"
       ],
-      "reason": "Django's built-in object-relational mapper",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "url": "https://docs.djangoproject.com/en/stable/topics/db/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -5917,16 +5917,16 @@
       ],
       "level": "unknown",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "topics": [
         "django"
       ],
       "milestones": [
         "M05"
       ],
-      "reason": "Django's built-in template language",
+      "reason": "Official Django walkthrough building models, ORM queries, views, forms, and admin.",
       "url": "https://docs.djangoproject.com/en/stable/topics/templates/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {
@@ -5965,16 +5965,16 @@
       ],
       "level": "unknown",
       "cost": "free",
-      "certificate": "unknown",
+      "certificate": "none",
       "topics": [
         "deployment"
       ],
       "milestones": [
         "M11"
       ],
-      "reason": "Multi-container local environments",
+      "reason": "Official beginner path for containers, images, volumes, and Docker Compose.",
       "url": "https://docs.docker.com/compose/",
-      "review_status": "unchecked",
+      "review_status": "reviewed",
       "core_sequence": true
     },
     {

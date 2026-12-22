@@ -13,7 +13,7 @@ Mapped to milestones. Use local fixtures or SQLite/Docker alternatives when host
 | [Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world) | Miguel Grinberg | intermediate | free | unchecked | M07 | Listed under Free Courses (Flask). |
 | [Frontend Mentor Challenges](https://www.frontendmentor.io/challenges) | Frontend Mentor | beginner | free_tier | unchecked | M01 | Listed under Free Courses (Practice). |
 | [PGExercises](https://pgexercises.com/) | PGExercises | intermediate | free | unchecked | M04 | Listed under Free Courses (SQL). |
-| [SQLBolt](https://sqlbolt.com/) | SQLBolt | beginner | free | unchecked | M04 | Listed under Free Courses (SQL). |
+| [SQLBolt](https://sqlbolt.com/) | SQLBolt | beginner | free | reviewed | M04 | Interactive in-browser SQL filters, joins, and aggregates before installing Postgres. |
 | [The Web Security Academy](https://portswigger.net/web-security) | PortSwigger | intermediate | free | unchecked | M10 | Listed under Free Courses (Security). |
 | [app-ideas](https://github.com/florinpop17/app-ideas) | Florin Pop | unknown | unknown | unchecked | M01 | Tiered application ideas with requirements and stretch goals |
 | [awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) | MunGell | unknown | unknown | unchecked | M01 | Open-source projects welcoming first-time contributors |

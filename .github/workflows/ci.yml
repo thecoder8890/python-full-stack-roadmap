@@ -8,8 +8,13 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   validate-and-test:
+    name: Validate, Drift, Links, Doctest, R01-R15 & FastAPI C01-C14
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,9 +27,11 @@ jobs:
         run: python3 scripts/generate_docs.py --check
       - name: Check internal links and anchors
         run: python3 scripts/check_links.py
-      - name: Run first-booking CLI unit tests
-        run: python3 -m unittest discover -s examples/first-booking -v
-      - name: Run database concurrency and query optimization checks
+      - name: Run first-booking doctests & unit tests
+        run: |
+          python3 -m doctest -v examples/first-booking/check.py
+          python3 -m unittest discover -s examples/first-booking -v
+      - name: Run SQLite concurrency & N+1 query optimization checks
         run: |
           python3 -m unittest examples.booking.contract.test_contract.DatabaseConcurrencyIntegrationTests -v
           python3 examples/booking/query_optimization_demo.py
@@ -36,3 +43,63 @@ jobs:
         run: |
           pip install -r examples/booking/fastapi/requirements.txt
           python3 -m unittest examples/booking/contract/test_contract.py -v
+
+  drf-postgres-contract:
+    name: DRF + PostgreSQL 16 Contract Tests (C01-C14)
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: booking_drf
+          POSTGRES_USER: booking
+          POSTGRES_PASSWORD: booking_ci_password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U booking -d booking_drf"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=10
+    env:
+      APP_ENV: test
+      POSTGRES_DB: booking_drf
+      POSTGRES_USER: booking
+      POSTGRES_PASSWORD: booking_ci_password
+      POSTGRES_HOST: 127.0.0.1
+      POSTGRES_PORT: "5432"
+      DJANGO_SECRET_KEY: ci-only-insecure-secret-key
+      DJANGO_DEBUG: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install DRF dependencies
+        run: pip install -r examples/booking/drf/requirements.txt
+      - name: Run migrations and seed booking data
+        working-directory: examples/booking/drf
+        run: |
+          python3 manage.py migrate --noinput
+          python3 manage.py seed_booking_data
+      - name: Start DRF server and run shared contract tests
+        run: |
+          (
+            cd examples/booking/drf
+            exec python3 manage.py runserver 127.0.0.1:8000 --noreload
+          ) > /tmp/drf.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+
+          for i in $(seq 1 30); do
+            if python3 -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)" 2>/dev/null; then
+              break
+            fi
+            if [ "$i" -eq 30 ]; then
+              cat /tmp/drf.log
+              exit 1
+            fi
+            sleep 1
+          done
+
+          BOOKING_BASE_URL=http://127.0.0.1:8000 python3 -m unittest examples/booking/contract/test_contract.py -v

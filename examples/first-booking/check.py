@@ -45,13 +45,25 @@ class CheckResult:
 
 
 def check_stream(stream: TextIO) -> CheckResult:
-    """Validate and scan a CSV stream for duplicate (room, slot) pairs.
+    r"""Validate and scan a CSV stream for duplicate (room, slot) pairs.
 
-    Rules:
-    - File must not be empty; line 1 must be exact header `room,slot`.
-    - Blank lines and embedded newlines are rejected for predictable line numbering.
-    - Each data row must have exactly 2 non-empty fields after trimming outer whitespace.
-    - Case and leading zeros are preserved (e.g., `09` stays `09`, `A` != `a`).
+    Clean input returns zero duplicates:
+
+    >>> import io
+    >>> check_stream(io.StringIO("room,slot\nA,09\nB,09\n"))
+    CheckResult(rows=2, unique=2, duplicates=())
+
+    Duplicate (room, slot) pairs report the physical line and first occurrence:
+
+    >>> check_stream(io.StringIO("room,slot\nA,09\nA,09\n")).duplicates
+    (DuplicateMatch(row=3, first=2, room='A', slot='09'),)
+
+    An empty stream raises ValidationError:
+
+    >>> check_stream(io.StringIO(""))
+    Traceback (most recent call last):
+        ...
+    check.ValidationError: Input file is empty; expected header 'room,slot'.
     """
     raw_lines = stream.read().splitlines(keepends=False)
     if not raw_lines:

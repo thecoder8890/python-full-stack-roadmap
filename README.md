@@ -41,6 +41,8 @@ Requires Python 3.10+. See [`START-HERE.md`](START-HERE.md) for a 5-minute diagn
 
 </details>
 
+![Booking race condition: Alice receives 201 Created while Bob receives 409 slot_taken and refreshes availability](docs/assets/booking-race.svg)
+
 ## 1. Choose Your Route
 
 | Reader | Starting Skill | First Task | Expected Output | Next Link |
